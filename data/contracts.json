@@ -3,7 +3,7 @@
  "source_url": "https://www.afl.com.au/news",
  "attribution": "Contract & movement events from the AFL's own content API and AFLRATINGS' reporting, with hand-verified corrections; each event links to its source. The AFL does not disclose contract terms — no dollar figures are tracked.",
  "note": "Coverage runs from late 2021. end_estimated=true means the end year was inferred from the stated deal length, not quoted directly.",
- "count": 2266,
+ "count": 2269,
  "events": [
   {
    "name": "Scott Pendlebury",
@@ -31014,6 +31014,42 @@
    "end_estimated": false,
    "reporter": null,
    "source_url": "https://aflratings.com.au/2026/11/02/afl-delisted-free-agency-news/"
+  },
+  {
+   "name": "2026 AFL Draft Coverage Live",
+   "norm": "afldraftcoveragelive",
+   "date": "2026-11-17",
+   "kind": "signing",
+   "club": null,
+   "length": null,
+   "end_year": null,
+   "end_estimated": false,
+   "reporter": null,
+   "source_url": "https://aflratings.com.au/2026/11/17/2026-afl-draft-coverage/"
+  },
+  {
+   "name": "2026 AFL Draft: What each club said",
+   "norm": "afldraftwhateachclubsaid",
+   "date": "2026-11-19",
+   "kind": "signing",
+   "club": null,
+   "length": null,
+   "end_year": null,
+   "end_estimated": false,
+   "reporter": null,
+   "source_url": "https://aflratings.com.au/2026/11/19/2026-afl-draft-what-each-club-said/"
+  },
+  {
+   "name": "2026 AFL Draft: Top 10",
+   "norm": "afldrafttop",
+   "date": "2026-11-19",
+   "kind": "signing",
+   "club": null,
+   "length": null,
+   "end_year": null,
+   "end_estimated": false,
+   "reporter": null,
+   "source_url": "https://aflratings.com.au/2026/11/19/2026-afl-draft-top-10/"
   }
  ]
 }
