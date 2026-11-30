@@ -4862,8 +4862,8 @@
     "contestedPossessions": {
      "label": "Contested poss",
      "group": "ball",
-     "avg": 4.9,
-     "pct": 76
+     "avg": 5.0,
+     "pct": 78
     },
     "totalClearances": {
      "label": "Clearances",
@@ -4874,7 +4874,7 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 125.0,
+     "avg": 124.3,
      "pct": 24
     },
     "inside50s": {
@@ -7497,7 +7497,7 @@
      "label": "Intercepts",
      "group": "defence",
      "avg": 5.1,
-     "pct": 77
+     "pct": 78
     },
     "rebound50s": {
      "label": "Rebound 50s",
@@ -8681,8 +8681,8 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 161.8,
-     "pct": 35
+     "avg": 161.5,
+     "pct": 34
     },
     "inside50s": {
      "label": "Inside 50s",
@@ -11760,7 +11760,7 @@
      "label": "Metres gained",
      "group": "ball",
      "avg": 346.8,
-     "pct": 68
+     "pct": 67
     },
     "inside50s": {
      "label": "Inside 50s",
@@ -12489,7 +12489,7 @@
      "label": "Metres gained",
      "group": "ball",
      "avg": 161.6,
-     "pct": 34
+     "pct": 35
     },
     "inside50s": {
      "label": "Inside 50s",
@@ -13005,7 +13005,7 @@
      "label": "Intercepts",
      "group": "defence",
      "avg": 5.1,
-     "pct": 77
+     "pct": 78
     },
     "rebound50s": {
      "label": "Rebound 50s",
@@ -14351,7 +14351,7 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 346.5,
+     "avg": 346.8,
      "pct": 67
     },
     "inside50s": {
@@ -14463,7 +14463,7 @@
      "label": "Intercepts",
      "group": "defence",
      "avg": 5.1,
-     "pct": 77
+     "pct": 78
     },
     "rebound50s": {
      "label": "Rebound 50s",
@@ -22613,8 +22613,8 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 283.6,
-     "pct": 38
+     "avg": 284.6,
+     "pct": 39
     },
     "inside50s": {
      "label": "Inside 50s",
@@ -32090,7 +32090,7 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 283.6,
+     "avg": 284.0,
      "pct": 43
     },
     "inside50s": {
@@ -32120,8 +32120,8 @@
     "intercepts": {
      "label": "Intercepts",
      "group": "defence",
-     "avg": 5.2,
-     "pct": 81
+     "avg": 5.1,
+     "pct": 78
     },
     "rebound50s": {
      "label": "Rebound 50s",
@@ -42894,7 +42894,7 @@
      "label": "Intercepts",
      "group": "defence",
      "avg": 5.1,
-     "pct": 77
+     "pct": 78
     },
     "rebound50s": {
      "label": "Rebound 50s",
@@ -45050,7 +45050,7 @@
     "metresGained": {
      "label": "Metres gained",
      "group": "ball",
-     "avg": 174.4,
+     "avg": 173.3,
      "pct": 53
     },
     "inside50s": {

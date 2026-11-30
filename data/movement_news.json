@@ -2,6 +2,23 @@
  "source": "AFL.com.au",
  "source_url": "https://www.afl.com.au/news",
  "note": "Contract / free-agency / trade movement coverage from the AFL — headline & link only.",
- "count": 0,
- "items": []
+ "count": 2,
+ "items": [
+  {
+   "title": "The 10 biggest contract and trade stories to watch in 2027",
+   "summary": "Gettable's Cal Twomey and Riley Beveridge take a look at the contract and trade stories that will dominate 2027",
+   "date": "2026-11-29",
+   "author": "staff writers",
+   "tag": "Contract",
+   "url": "https://www.afl.com.au/news/1645102/the-10-biggest-contract-and-trade-stories-to-watch-in-2027"
+  },
+  {
+   "title": "Pre-season watch: Dogs add VFL star, Crows confirm First Nations signing",
+   "summary": "Get all the latest news ahead of the 2027 season",
+   "date": "2026-11-27",
+   "author": "staff writers",
+   "tag": "Trade",
+   "url": "https://www.afl.com.au/news/1643854/pre-season-watch-all-the-injury-news-list-changes-player-movement-rumours-and-more-ahead-of-the-2027-season"
+  }
+ ]
 }

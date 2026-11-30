@@ -80,7 +80,7 @@
     "karl amon",
     "caleb daniel"
    ],
-   "count": 43
+   "count": 44
   },
   "gun_mid": {
    "label": "Elite two-way midfielder",
@@ -91,7 +91,7 @@
     "zach merrett",
     "caleb serong"
    ],
-   "count": 50
+   "count": 49
   },
   "intercept_def": {
    "label": "Intercept key defender",
@@ -852,7 +852,7 @@
     },
     {
      "name": "Nathan Broad",
-     "similarity": 83.1
+     "similarity": 83.0
     },
     {
      "name": "Luke Trainor",
@@ -1204,7 +1204,7 @@
     },
     {
      "name": "Sam Taylor",
-     "similarity": 87.0
+     "similarity": 86.9
     },
     {
      "name": "Rhett Bazzo",
@@ -1614,7 +1614,7 @@
    "comps": [
     {
      "name": "Lachie Jones",
-     "similarity": 91.3
+     "similarity": 91.2
     },
     {
      "name": "Saad El-Hawli",
@@ -2148,7 +2148,7 @@
     },
     {
      "name": "Lachie Weller",
-     "similarity": 76.5
+     "similarity": 76.4
     }
    ]
   },
@@ -2454,7 +2454,7 @@
     },
     {
      "name": "Joe Fonti",
-     "similarity": 89.6
+     "similarity": 89.7
     },
     {
      "name": "Luke McDonald",
@@ -2856,35 +2856,35 @@
    "comps": [
     {
      "name": "Rhett Bazzo",
-     "similarity": 91.6
+     "similarity": 91.5
     },
     {
      "name": "Brennan Cox",
-     "similarity": 91.6
+     "similarity": 91.4
     },
     {
      "name": "Harry Dean",
-     "similarity": 91.0
+     "similarity": 90.8
     },
     {
      "name": "Buku Khamis",
-     "similarity": 88.6
-    },
-    {
-     "name": "Griffin Logue",
      "similarity": 88.4
     },
     {
-     "name": "Lewis Melican",
-     "similarity": 87.3
+     "name": "Griffin Logue",
+     "similarity": 88.3
     },
     {
      "name": "Jordon Butts",
      "similarity": 87.3
     },
     {
+     "name": "Lewis Melican",
+     "similarity": 87.2
+    },
+    {
      "name": "Esava Ratugolea",
-     "similarity": 87.0
+     "similarity": 86.9
     }
    ]
   },
@@ -5018,7 +5018,7 @@
    "comps": [
     {
      "name": "Callum Brown",
-     "similarity": 92.8
+     "similarity": 92.7
     },
     {
      "name": "Thomas Edwards",
@@ -5686,7 +5686,7 @@
     },
     {
      "name": "Sam Taylor",
-     "similarity": 79.6
+     "similarity": 79.7
     },
     {
      "name": "Dane Rampe",
@@ -5849,6 +5849,10 @@
      "similarity": 88.4
     },
     {
+     "name": "Jase Burgoyne",
+     "similarity": 87.4
+    },
+    {
      "name": "Massimo D'Ambrosio",
      "similarity": 84.9
     },
@@ -5871,10 +5875,6 @@
     {
      "name": "Dylan Stephens",
      "similarity": 79.6
-    },
-    {
-     "name": "Oliver Hollands",
-     "similarity": 79.0
     }
    ]
   },
@@ -6490,7 +6490,7 @@
    "comps": [
     {
      "name": "Hunter Clark",
-     "similarity": 91.3
+     "similarity": 91.2
     },
     {
      "name": "Dane Rampe",
@@ -7743,6 +7743,10 @@
      "similarity": 49.4
     },
     {
+     "name": "Jase Burgoyne",
+     "similarity": 49.1
+    },
+    {
      "name": "Marcus Windhager",
      "similarity": 47.5
     },
@@ -7756,10 +7760,6 @@
     },
     {
      "name": "Jai Serong",
-     "similarity": 40
-    },
-    {
-     "name": "Dylan Stephens",
      "similarity": 40
     }
    ]
@@ -8226,8 +8226,8 @@
   },
   "jase burgoyne": {
    "name": "Jase Burgoyne",
-   "role": "gun_mid",
-   "role_label": "Elite two-way midfielder",
+   "role": "outside_mid",
+   "role_label": "Outside / run midfielder",
    "role_group": "MID",
    "confidence": "low",
    "secondary_role": null,
@@ -8237,36 +8237,36 @@
    "manual_note": null,
    "comps": [
     {
-     "name": "Jack Crisp",
-     "similarity": 86.0
+     "name": "Sam Flanders",
+     "similarity": 87.4
     },
     {
-     "name": "Kane McAuliffe",
-     "similarity": 80.9
+     "name": "Marcus Windhager",
+     "similarity": 85.7
     },
     {
-     "name": "Jy Simpkin",
-     "similarity": 79.7
+     "name": "Jai Serong",
+     "similarity": 84.2
     },
     {
-     "name": "Touk Miller",
-     "similarity": 79.5
+     "name": "Jarrod Berry",
+     "similarity": 81.7
     },
     {
-     "name": "Darcy Wilson",
-     "similarity": 78.0
+     "name": "Massimo D'Ambrosio",
+     "similarity": 81.5
     },
     {
-     "name": "Hayden Young",
-     "similarity": 77.8
+     "name": "Neil Erasmus",
+     "similarity": 77.7
     },
     {
-     "name": "Tim Kelly",
-     "similarity": 77.5
+     "name": "Matt Roberts",
+     "similarity": 76.8
     },
     {
-     "name": "Oliver Dempsey",
-     "similarity": 77.0
+     "name": "Blake Acres",
+     "similarity": 76.7
     }
    ]
   },
@@ -8472,7 +8472,7 @@
     },
     {
      "name": "Corey Durdin",
-     "similarity": 92.8
+     "similarity": 92.7
     },
     {
      "name": "Thomas Edwards",
@@ -8621,6 +8621,10 @@
      "similarity": 57.7
     },
     {
+     "name": "Jase Burgoyne",
+     "similarity": 57.7
+    },
+    {
      "name": "Massimo D'Ambrosio",
      "similarity": 56.5
     },
@@ -8631,10 +8635,6 @@
     {
      "name": "Dylan Stephens",
      "similarity": 53.6
-    },
-    {
-     "name": "Cooper Lord",
-     "similarity": 52.2
     }
    ]
   },
@@ -8798,7 +8798,7 @@
     },
     {
      "name": "Joe Fonti",
-     "similarity": 87.0
+     "similarity": 87.1
     },
     {
      "name": "Jaspa Fletcher",
@@ -8864,7 +8864,7 @@
     },
     {
      "name": "Cam Mackenzie",
-     "similarity": 84.7
+     "similarity": 84.8
     }
    ]
   },
@@ -8994,7 +8994,7 @@
     },
     {
      "name": "Adam Treloar",
-     "similarity": 81.1
+     "similarity": 81.2
     },
     {
      "name": "Christian Moraes",
@@ -9119,6 +9119,10 @@
      "similarity": 71.1
     },
     {
+     "name": "Jase Burgoyne",
+     "similarity": 70.5
+    },
+    {
      "name": "Sam Flanders",
      "similarity": 70.3
     },
@@ -9137,10 +9141,6 @@
     {
      "name": "Dylan Stephens",
      "similarity": 60.3
-    },
-    {
-     "name": "Corey Wagner",
-     "similarity": 59.8
     }
    ]
   },
@@ -10220,7 +10220,7 @@
     },
     {
      "name": "Sam Taylor",
-     "similarity": 91.6
+     "similarity": 91.5
     },
     {
      "name": "Jordon Butts",
@@ -10470,7 +10470,7 @@
     },
     {
      "name": "George Hewett",
-     "similarity": 86.1
+     "similarity": 86.0
     },
     {
      "name": "Dyson Sharp",
@@ -10500,7 +10500,7 @@
     },
     {
      "name": "Mabior Chol",
-     "similarity": 87.3
+     "similarity": 87.2
     },
     {
      "name": "Aaron Cadman",
@@ -10787,11 +10787,11 @@
      "similarity": 84.5
     },
     {
-     "name": "Lachy Dovaston",
+     "name": "Jordan Croft",
      "similarity": 84.4
     },
     {
-     "name": "Jordan Croft",
+     "name": "Lachy Dovaston",
      "similarity": 84.4
     },
     {
@@ -10818,7 +10818,7 @@
     },
     {
      "name": "Mabior Chol",
-     "similarity": 91.8
+     "similarity": 91.7
     },
     {
      "name": "Oliver Henry",
@@ -10863,10 +10863,6 @@
      "similarity": 86.6
     },
     {
-     "name": "Jase Burgoyne",
-     "similarity": 80.9
-    },
-    {
      "name": "Hayden Young",
      "similarity": 80.6
     },
@@ -10889,6 +10885,10 @@
     {
      "name": "Touk Miller",
      "similarity": 79.0
+    },
+    {
+     "name": "Jack Bowes",
+     "similarity": 78.4
     }
    ]
   },
@@ -10930,7 +10930,7 @@
     },
     {
      "name": "Joe Fonti",
-     "similarity": 89.2
+     "similarity": 89.5
     },
     {
      "name": "Zach Guthrie",
@@ -11240,7 +11240,7 @@
     },
     {
      "name": "Sam Taylor",
-     "similarity": 86.9
+     "similarity": 86.8
     },
     {
      "name": "Brennan Cox",
@@ -12615,6 +12615,10 @@
      "similarity": 86.7
     },
     {
+     "name": "Jase Burgoyne",
+     "similarity": 85.7
+    },
+    {
      "name": "Massimo D'Ambrosio",
      "similarity": 85.2
     },
@@ -12633,10 +12637,6 @@
     {
      "name": "Jarrod Berry",
      "similarity": 82.8
-    },
-    {
-     "name": "Corey Wagner",
-     "similarity": 82.1
     }
    ]
   },
@@ -16813,11 +16813,11 @@
      "similarity": 85.9
     },
     {
-     "name": "Matthew Jefferson",
+     "name": "Corey Durdin",
      "similarity": 85.5
     },
     {
-     "name": "Corey Durdin",
+     "name": "Matthew Jefferson",
      "similarity": 85.5
     },
     {
@@ -18320,7 +18320,7 @@
     },
     {
      "name": "Zach Guthrie",
-     "similarity": 89.6
+     "similarity": 89.7
     },
     {
      "name": "Isaac Quaynor",
@@ -18328,19 +18328,19 @@
     },
     {
      "name": "Logan Evans",
-     "similarity": 89.2
-    },
-    {
-     "name": "Marcus Herbert",
-     "similarity": 87.0
+     "similarity": 89.5
     },
     {
      "name": "Jaxon Prior",
-     "similarity": 87.0
+     "similarity": 87.2
     },
     {
-     "name": "Karl Worner",
-     "similarity": 86.6
+     "name": "Marcus Herbert",
+     "similarity": 87.1
+    },
+    {
+     "name": "Jacob Farrow",
+     "similarity": 86.7
     }
    ]
   },
@@ -18734,7 +18734,7 @@
     },
     {
      "name": "Jack Buller",
-     "similarity": 82.0
+     "similarity": 81.9
     },
     {
      "name": "Xavier Bamert",
@@ -18875,12 +18875,12 @@
      "similarity": 91.4
     },
     {
-     "name": "Sam Taylor",
+     "name": "Griffin Logue",
      "similarity": 91.0
     },
     {
-     "name": "Griffin Logue",
-     "similarity": 91.0
+     "name": "Sam Taylor",
+     "similarity": 90.8
     },
     {
      "name": "Brennan Cox",
@@ -20038,7 +20038,7 @@
     },
     {
      "name": "Mabior Chol",
-     "similarity": 80.4
+     "similarity": 80.3
     },
     {
      "name": "Aaron Cadman",
@@ -20548,7 +20548,7 @@
     },
     {
      "name": "Joe Fonti",
-     "similarity": 83.0
+     "similarity": 82.8
     }
    ]
   },
@@ -21034,7 +21034,7 @@
     },
     {
      "name": "Joe Fonti",
-     "similarity": 85.3
+     "similarity": 85.2
     },
     {
      "name": "Blake Hardwick",
@@ -21301,10 +21301,6 @@
    "manual_note": null,
    "comps": [
     {
-     "name": "Jase Burgoyne",
-     "similarity": 86.0
-    },
-    {
      "name": "Zach Merrett",
      "similarity": 82.1
     },
@@ -21331,6 +21327,10 @@
     {
      "name": "Hayden Young",
      "similarity": 78.6
+    },
+    {
+     "name": "Patrick Lipinski",
+     "similarity": 77.5
     }
    ]
   },
@@ -21456,7 +21456,7 @@
     },
     {
      "name": "Ryley Sanders",
-     "similarity": 86.1
+     "similarity": 86.0
     },
     {
      "name": "Ollie Wines",
@@ -21782,7 +21782,7 @@
     },
     {
      "name": "Zach Guthrie",
-     "similarity": 83.7
+     "similarity": 83.6
     },
     {
      "name": "Isaac Quaynor",
@@ -21958,7 +21958,7 @@
     },
     {
      "name": "Alex Pearce",
-     "similarity": 93.1
+     "similarity": 93.0
     },
     {
      "name": "Oscar Adams",
@@ -23744,7 +23744,7 @@
     },
     {
      "name": "Joel Hamling",
-     "similarity": 93.1
+     "similarity": 93.0
     },
     {
      "name": "James Borlase",
@@ -25672,7 +25672,7 @@
    "comps": [
     {
      "name": "Aaron Cadman",
-     "similarity": 91.8
+     "similarity": 91.7
     },
     {
      "name": "Ben Long",
@@ -25700,7 +25700,7 @@
     },
     {
      "name": "Cooper Sharman",
-     "similarity": 87.3
+     "similarity": 87.2
     }
    ]
   },
@@ -26232,7 +26232,7 @@
     },
     {
      "name": "Sam Taylor",
-     "similarity": 91.6
+     "similarity": 91.4
     },
     {
      "name": "Jordon Butts",
@@ -26741,11 +26741,11 @@
      "similarity": 87.8
     },
     {
-     "name": "Mason Wood",
+     "name": "Ed Langdon",
      "similarity": 86.6
     },
     {
-     "name": "Ed Langdon",
+     "name": "Mason Wood",
      "similarity": 86.6
     },
     {

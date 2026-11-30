@@ -71921,10 +71921,18 @@
    },
    {
     "cd_id": "CD_I1006121",
-    "rank": 7,
+    "rank": 5,
     "rating": 591.1,
     "name": "Zak Butters",
     "team": "PORT",
+    "games": 17.0
+   },
+   {
+    "cd_id": "CD_I1015507",
+    "rank": 7,
+    "rating": 585.8,
+    "name": "Nasiah Wanganeen-Milera",
+    "team": "STK",
     "games": 17.0
    },
    {
@@ -71946,7 +71954,7 @@
    {
     "cd_id": "CD_I1004965",
     "rank": 9,
-    "rating": 561.8,
+    "rating": 566.8,
     "name": "Tristan Xerri",
     "team": "NMFC",
     "games": 19.0
@@ -71968,14 +71976,6 @@
     "games": 27.0
    },
    {
-    "cd_id": "CD_I1015507",
-    "rank": 13,
-    "rating": 545.7,
-    "name": "Nasiah Wanganeen-Milera",
-    "team": "STK",
-    "games": 17.0
-   },
-   {
     "cd_id": "CD_I1008541",
     "rank": 14,
     "rating": 539.5,
@@ -71990,14 +71990,6 @@
     "name": "Bailey Smith",
     "team": "GEEL",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I1009528",
-    "rank": 17,
-    "rating": 537.3,
-    "name": "Tom Green",
-    "team": "GWS",
-    "games": 0.0
    },
    {
     "cd_id": "CD_I1009399",
@@ -72032,14 +72024,6 @@
     "games": 18.0
    },
    {
-    "cd_id": "CD_I1002267",
-    "rank": 18,
-    "rating": 525.1,
-    "name": "Luke Davies-Uniacke",
-    "team": "NMFC",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1012014",
     "rank": 18,
     "rating": 522.8,
@@ -72054,14 +72038,6 @@
     "name": "Jordan Dawson",
     "team": "ADEL",
     "games": 22.0
-   },
-   {
-    "cd_id": "CD_I1023266",
-    "rank": 20,
-    "rating": 520.5,
-    "name": "Finn Callaghan",
-    "team": "GWS",
-    "games": 19.0
    },
    {
     "cd_id": "CD_I298210",
@@ -72096,6 +72072,22 @@
     "games": 22.0
    },
    {
+    "cd_id": "CD_I1023266",
+    "rank": 21,
+    "rating": 514.5,
+    "name": "Finn Callaghan",
+    "team": "GWS",
+    "games": 19.0
+   },
+   {
+    "cd_id": "CD_I1002267",
+    "rank": 23,
+    "rating": 514.3,
+    "name": "Luke Davies-Uniacke",
+    "team": "NMFC",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I290799",
     "rank": 27,
     "rating": 505.1,
@@ -72104,20 +72096,20 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I994389",
-    "rank": 27,
-    "rating": 502.6,
-    "name": "Jack Sinclair",
-    "team": "STK",
-    "games": 15.0
-   },
-   {
     "cd_id": "CD_I1020895",
-    "rank": 29,
-    "rating": 492.8,
+    "rank": 24,
+    "rating": 494.7,
     "name": "Jai Newcombe",
     "team": "HAW",
     "games": 25.0
+   },
+   {
+    "cd_id": "CD_I1009528",
+    "rank": 24,
+    "rating": 489.2,
+    "name": "Tom Green",
+    "team": "GWS",
+    "games": 0.0
    },
    {
     "cd_id": "CD_I1006028",
@@ -72126,6 +72118,14 @@
     "name": "Nick Blakey",
     "team": "SYD",
     "games": 22.0
+   },
+   {
+    "cd_id": "CD_I994389",
+    "rank": 30,
+    "rating": 480.8,
+    "name": "Jack Sinclair",
+    "team": "STK",
+    "games": 15.0
    },
    {
     "cd_id": "CD_I996708",
@@ -72153,8 +72153,8 @@
    },
    {
     "cd_id": "CD_I992016",
-    "rank": 32,
-    "rating": 472.7,
+    "rank": 31,
+    "rating": 473.6,
     "name": "Zach Merrett",
     "team": "ESS",
     "games": 23.0
@@ -72166,6 +72166,14 @@
     "name": "George Hewett",
     "team": "CARL",
     "games": 21.0
+   },
+   {
+    "cd_id": "CD_I1023473",
+    "rank": 34,
+    "rating": 465.6,
+    "name": "Nick Watson",
+    "team": "HAW",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I298174",
@@ -72184,11 +72192,27 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I1009253",
-    "rank": 35,
-    "rating": 459.5,
-    "name": "Lachie Ash",
+    "cd_id": "CD_I1015810",
+    "rank": 33,
+    "rating": 458.4,
+    "name": "Sam Durham",
+    "team": "ESS",
+    "games": 20.0
+   },
+   {
+    "cd_id": "CD_I996701",
+    "rank": 34,
+    "rating": 457.4,
+    "name": "Clayton Oliver",
     "team": "GWS",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I1020855",
+    "rank": 39,
+    "rating": 452.9,
+    "name": "Max Hall",
+    "team": "STK",
     "games": 23.0
    },
    {
@@ -72216,20 +72240,12 @@
     "games": 13.0
    },
    {
-    "cd_id": "CD_I996701",
-    "rank": 37,
-    "rating": 442.4,
-    "name": "Clayton Oliver",
+    "cd_id": "CD_I1009253",
+    "rank": 41,
+    "rating": 445.4,
+    "name": "Lachie Ash",
     "team": "GWS",
     "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1015810",
-    "rank": 46,
-    "rating": 437.4,
-    "name": "Sam Durham",
-    "team": "ESS",
-    "games": 20.0
    },
    {
     "cd_id": "CD_I261224",
@@ -72256,14 +72272,6 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I992468",
-    "rank": 47,
-    "rating": 431.5,
-    "name": "Rowan Marshall",
-    "team": "STK",
-    "games": 21.0
-   },
-   {
     "cd_id": "CD_I990291",
     "rank": 49,
     "rating": 430.5,
@@ -72278,14 +72286,6 @@
     "name": "Sam Walsh",
     "team": "CARL",
     "games": 25.0
-   },
-   {
-    "cd_id": "CD_I1011640",
-    "rank": 50,
-    "rating": 429.6,
-    "name": "Jason Horne-Francis",
-    "team": "PORT",
-    "games": 21.0
    },
    {
     "cd_id": "CD_I293871",
@@ -72304,20 +72304,12 @@
     "games": 13.0
    },
    {
-    "cd_id": "CD_I1000980",
-    "rank": 59,
-    "rating": 425.7,
-    "name": "Lloyd Meek",
-    "team": "HAW",
-    "games": 25.0
-   },
-   {
-    "cd_id": "CD_I1023518",
-    "rank": 53,
-    "rating": 425.3,
-    "name": "Harry Sheezel",
-    "team": "NMFC",
-    "games": 22.0
+    "cd_id": "CD_I1011640",
+    "rank": 54,
+    "rating": 424.7,
+    "name": "Jason Horne-Francis",
+    "team": "PORT",
+    "games": 21.0
    },
    {
     "cd_id": "CD_I1001398",
@@ -72333,6 +72325,14 @@
     "rating": 423.2,
     "name": "Riley Thilthorpe",
     "team": "ADEL",
+    "games": 22.0
+   },
+   {
+    "cd_id": "CD_I1023518",
+    "rank": 56,
+    "rating": 422.8,
+    "name": "Harry Sheezel",
+    "team": "NMFC",
     "games": 22.0
    },
    {
@@ -72360,6 +72360,22 @@
     "games": 25.0
    },
    {
+    "cd_id": "CD_I1008436",
+    "rank": 57,
+    "rating": 417.0,
+    "name": "Kieren Briggs",
+    "team": "GWS",
+    "games": 18.0
+   },
+   {
+    "cd_id": "CD_I992468",
+    "rank": 59,
+    "rating": 415.2,
+    "name": "Rowan Marshall",
+    "team": "STK",
+    "games": 21.0
+   },
+   {
     "cd_id": "CD_I1004938",
     "rank": 62,
     "rating": 415.1,
@@ -72374,30 +72390,6 @@
     "name": "Jeremy Cameron",
     "team": "GEEL",
     "games": 19.0
-   },
-   {
-    "cd_id": "CD_I1008436",
-    "rank": 64,
-    "rating": 410.5,
-    "name": "Kieren Briggs",
-    "team": "GWS",
-    "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1004912",
-    "rank": 68,
-    "rating": 407.1,
-    "name": "Tom De Koning",
-    "team": "STK",
-    "games": 20.0
-   },
-   {
-    "cd_id": "CD_I296422",
-    "rank": 69,
-    "rating": 406.7,
-    "name": "Callum Wilkie",
-    "team": "STK",
-    "games": 23.0
    },
    {
     "cd_id": "CD_I1017126",
@@ -72416,14 +72408,6 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I1006314",
-    "rank": 69,
-    "rating": 403.5,
-    "name": "Dylan Moore",
-    "team": "HAW",
-    "games": 24.0
-   },
-   {
     "cd_id": "CD_I260257",
     "rank": 67,
     "rating": 402.9,
@@ -72432,12 +72416,12 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I992330",
-    "rank": 69,
-    "rating": 402.3,
-    "name": "Jordon Sweet",
-    "team": "PORT",
-    "games": 22.0
+    "cd_id": "CD_I1017110",
+    "rank": 68,
+    "rating": 402.4,
+    "name": "Josh Ward",
+    "team": "HAW",
+    "games": 25.0
    },
    {
     "cd_id": "CD_I993993",
@@ -72454,14 +72438,6 @@
     "name": "James Rowbottom",
     "team": "SYD",
     "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1027935",
-    "rank": 73,
-    "rating": 400.3,
-    "name": "Josh Weddle",
-    "team": "HAW",
-    "games": 22.0
    },
    {
     "cd_id": "CD_I1025034",
@@ -72496,6 +72472,14 @@
     "games": 19.0
    },
    {
+    "cd_id": "CD_I296422",
+    "rank": 73,
+    "rating": 397.1,
+    "name": "Callum Wilkie",
+    "team": "STK",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I1012819",
     "rank": 76,
     "rating": 395.4,
@@ -72520,6 +72504,14 @@
     "games": 26.0
    },
    {
+    "cd_id": "CD_I295344",
+    "rank": 74,
+    "rating": 390.3,
+    "name": "Toby Greene",
+    "team": "GWS",
+    "games": 21.0
+   },
+   {
     "cd_id": "CD_I1005054",
     "rank": 75,
     "rating": 389.5,
@@ -72528,20 +72520,20 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I295344",
-    "rank": 72,
-    "rating": 389.5,
-    "name": "Toby Greene",
-    "team": "GWS",
-    "games": 21.0
+    "cd_id": "CD_I1006314",
+    "rank": 75,
+    "rating": 387.4,
+    "name": "Dylan Moore",
+    "team": "HAW",
+    "games": 24.0
    },
    {
-    "cd_id": "CD_I1000972",
-    "rank": 77,
-    "rating": 385.5,
-    "name": "Willem Drew",
-    "team": "PORT",
-    "games": 22.0
+    "cd_id": "CD_I291351",
+    "rank": 76,
+    "rating": 385.9,
+    "name": "Jack Gunston",
+    "team": "HAW",
+    "games": 19.0
    },
    {
     "cd_id": "CD_I1006152",
@@ -72552,20 +72544,20 @@
     "games": 27.0
    },
    {
-    "cd_id": "CD_I295467",
-    "rank": 83,
-    "rating": 382.9,
-    "name": "Jack Macrae",
-    "team": "STK",
-    "games": 12.0
-   },
-   {
     "cd_id": "CD_I1012825",
     "rank": 78,
     "rating": 382.8,
     "name": "Jake Bowey",
     "team": "MELB",
     "games": 16.0
+   },
+   {
+    "cd_id": "CD_I1000972",
+    "rank": 80,
+    "rating": 382.3,
+    "name": "Willem Drew",
+    "team": "PORT",
+    "games": 22.0
    },
    {
     "cd_id": "CD_I1009378",
@@ -72592,6 +72584,22 @@
     "games": 27.0
    },
    {
+    "cd_id": "CD_I296254",
+    "rank": 84,
+    "rating": 378.4,
+    "name": "Jarman Impey",
+    "team": "HAW",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I993998",
+    "rank": 87,
+    "rating": 376.8,
+    "name": "Jy Simpkin",
+    "team": "NMFC",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I1002235",
     "rank": 96,
     "rating": 376.5,
@@ -72608,14 +72616,6 @@
     "games": 23.0
    },
    {
-    "cd_id": "CD_I993998",
-    "rank": 91,
-    "rating": 375.5,
-    "name": "Jy Simpkin",
-    "team": "NMFC",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I999391",
     "rank": 90,
     "rating": 374.4,
@@ -72624,18 +72624,26 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I294305",
+    "cd_id": "CD_I992330",
     "rank": 87,
-    "rating": 373.2,
-    "name": "Lachie Whitfield",
-    "team": "GWS",
-    "games": 21.0
+    "rating": 373.0,
+    "name": "Jordon Sweet",
+    "team": "PORT",
+    "games": 22.0
    },
    {
-    "cd_id": "CD_I1009260",
-    "rank": 98,
-    "rating": 373.0,
-    "name": "Sam Flanders",
+    "cd_id": "CD_I290778",
+    "rank": 92,
+    "rating": 371.9,
+    "name": "Luke Parker",
+    "team": "NMFC",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I295467",
+    "rank": 89,
+    "rating": 371.7,
+    "name": "Jack Macrae",
     "team": "STK",
     "games": 12.0
    },
@@ -72656,20 +72664,12 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I297354",
-    "rank": 103,
-    "rating": 371.3,
-    "name": "Karl Amon",
-    "team": "HAW",
-    "games": 20.0
-   },
-   {
-    "cd_id": "CD_I290778",
-    "rank": 97,
-    "rating": 369.7,
-    "name": "Luke Parker",
-    "team": "NMFC",
-    "games": 23.0
+    "cd_id": "CD_I294305",
+    "rank": 92,
+    "rating": 368.0,
+    "name": "Lachie Whitfield",
+    "team": "GWS",
+    "games": 21.0
    },
    {
     "cd_id": "CD_I1012807",
@@ -72680,6 +72680,14 @@
     "games": 24.0
    },
    {
+    "cd_id": "CD_I1000980",
+    "rank": 98,
+    "rating": 364.9,
+    "name": "Lloyd Meek",
+    "team": "HAW",
+    "games": 25.0
+   },
+   {
     "cd_id": "CD_I992059",
     "rank": 110,
     "rating": 364.5,
@@ -72688,20 +72696,12 @@
     "games": 26.0
    },
    {
-    "cd_id": "CD_I998102",
-    "rank": 101,
-    "rating": 363.7,
-    "name": "Andrew McGrath",
+    "cd_id": "CD_I997078",
+    "rank": 99,
+    "rating": 363.2,
+    "name": "Mason Redman",
     "team": "ESS",
-    "games": 20.0
-   },
-   {
-    "cd_id": "CD_I291351",
-    "rank": 116,
-    "rating": 362.3,
-    "name": "Jack Gunston",
-    "team": "HAW",
-    "games": 19.0
+    "games": 16.0
    },
    {
     "cd_id": "CD_I990882",
@@ -72712,12 +72712,12 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I1023473",
-    "rank": 119,
-    "rating": 360.8,
-    "name": "Nick Watson",
+    "cd_id": "CD_I297566",
+    "rank": 100,
+    "rating": 360.6,
+    "name": "James Sicily",
     "team": "HAW",
-    "games": 23.0
+    "games": 24.0
    },
    {
     "cd_id": "CD_I295898",
@@ -72736,14 +72736,6 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I297566",
-    "rank": 120,
-    "rating": 358.8,
-    "name": "James Sicily",
-    "team": "HAW",
-    "games": 24.0
-   },
-   {
     "cd_id": "CD_I1002239",
     "rank": 108,
     "rating": 358.2,
@@ -72752,28 +72744,28 @@
     "games": 22.0
    },
    {
+    "cd_id": "CD_I998102",
+    "rank": 106,
+    "rating": 357.7,
+    "name": "Andrew McGrath",
+    "team": "ESS",
+    "games": 20.0
+   },
+   {
+    "cd_id": "CD_I1027790",
+    "rank": 104,
+    "rating": 357.4,
+    "name": "Hugo Garcia",
+    "team": "STK",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I1011936",
     "rank": 124,
     "rating": 357.0,
     "name": "Justin McInerney",
     "team": "SYD",
     "games": 14.0
-   },
-   {
-    "cd_id": "CD_I1009708",
-    "rank": 110,
-    "rating": 356.9,
-    "name": "Jack Buckley",
-    "team": "GWS",
-    "games": 9.0
-   },
-   {
-    "cd_id": "CD_I1020855",
-    "rank": 122,
-    "rating": 356.3,
-    "name": "Max Hall",
-    "team": "STK",
-    "games": 23.0
    },
    {
     "cd_id": "CD_I1001438",
@@ -72808,12 +72800,20 @@
     "games": 19.0
    },
    {
-    "cd_id": "CD_I1017110",
-    "rank": 130,
+    "cd_id": "CD_I1027935",
+    "rank": 110,
     "rating": 354.0,
-    "name": "Josh Ward",
+    "name": "Josh Weddle",
     "team": "HAW",
-    "games": 25.0
+    "games": 22.0
+   },
+   {
+    "cd_id": "CD_I1008083",
+    "rank": 110,
+    "rating": 353.8,
+    "name": "Connor Idun",
+    "team": "GWS",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I1023708",
@@ -72824,12 +72824,44 @@
     "games": 27.0
    },
    {
+    "cd_id": "CD_I293884",
+    "rank": 111,
+    "rating": 353.8,
+    "name": "Jake Stringer",
+    "team": "GWS",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I1002404",
     "rank": 124,
     "rating": 353.7,
     "name": "Aaron Naughton",
     "team": "WB",
     "games": 24.0
+   },
+   {
+    "cd_id": "CD_I993794",
+    "rank": 112,
+    "rating": 353.7,
+    "name": "Blake Hardwick",
+    "team": "HAW",
+    "games": 25.0
+   },
+   {
+    "cd_id": "CD_I993107",
+    "rank": 112,
+    "rating": 353.2,
+    "name": "Harry Himmelberg",
+    "team": "GWS",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I1001299",
+    "rank": 115,
+    "rating": 352.9,
+    "name": "Connor Rozee",
+    "team": "PORT",
+    "games": 2.0
    },
    {
     "cd_id": "CD_I1017051",
@@ -72848,28 +72880,12 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I1020650",
-    "rank": 118,
-    "rating": 350.9,
-    "name": "Darcy Jones",
-    "team": "GWS",
-    "games": 0.0
-   },
-   {
     "cd_id": "CD_I1023500",
     "rank": 118,
     "rating": 350.6,
     "name": "Bailey Humphrey",
     "team": "GCFC",
     "games": 20.0
-   },
-   {
-    "cd_id": "CD_I990290",
-    "rank": 137,
-    "rating": 350.4,
-    "name": "Tom Barrass",
-    "team": "HAW",
-    "games": 21.0
    },
    {
     "cd_id": "CD_I1000072",
@@ -72894,14 +72910,6 @@
     "name": "Jacob Weitering",
     "team": "CARL",
     "games": 14.0
-   },
-   {
-    "cd_id": "CD_I993794",
-    "rank": 138,
-    "rating": 349.3,
-    "name": "Blake Hardwick",
-    "team": "HAW",
-    "games": 25.0
    },
    {
     "cd_id": "CD_I295461",
@@ -72936,14 +72944,6 @@
     "games": 23.0
    },
    {
-    "cd_id": "CD_I1008083",
-    "rank": 131,
-    "rating": 347.5,
-    "name": "Connor Idun",
-    "team": "GWS",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1016433",
     "rank": 126,
     "rating": 347.5,
@@ -72952,20 +72952,36 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I998114",
-    "rank": 142,
-    "rating": 345.6,
-    "name": "Jack Scrimshaw",
-    "team": "HAW",
-    "games": 6.0
+    "cd_id": "CD_I295584",
+    "rank": 127,
+    "rating": 346.9,
+    "name": "Bradley Hill",
+    "team": "STK",
+    "games": 23.0
    },
    {
-    "cd_id": "CD_I1002947",
+    "cd_id": "CD_I1005247",
     "rank": 128,
-    "rating": 344.6,
-    "name": "Paul Curtis",
-    "team": "NMFC",
+    "rating": 345.4,
+    "name": "Sam Taylor",
+    "team": "GWS",
+    "games": 12.0
+   },
+   {
+    "cd_id": "CD_I1004912",
+    "rank": 133,
+    "rating": 344.1,
+    "name": "Tom De Koning",
+    "team": "STK",
     "games": 20.0
+   },
+   {
+    "cd_id": "CD_I1009260",
+    "rank": 137,
+    "rating": 342.5,
+    "name": "Sam Flanders",
+    "team": "STK",
+    "games": 12.0
    },
    {
     "cd_id": "CD_I990740",
@@ -72984,6 +73000,14 @@
     "games": 23.0
    },
    {
+    "cd_id": "CD_I1009708",
+    "rank": 140,
+    "rating": 341.7,
+    "name": "Jack Buckley",
+    "team": "GWS",
+    "games": 9.0
+   },
+   {
     "cd_id": "CD_I998260",
     "rank": 133,
     "rating": 341.3,
@@ -72992,12 +73016,12 @@
     "games": 9.0
    },
    {
-    "cd_id": "CD_I1002251",
-    "rank": 143,
-    "rating": 341.1,
-    "name": "Brent Daniels",
-    "team": "GWS",
-    "games": 10.0
+    "cd_id": "CD_I998134",
+    "rank": 134,
+    "rating": 341.2,
+    "name": "Josh Battle",
+    "team": "HAW",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I1028546",
@@ -73016,12 +73040,12 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I1012857",
-    "rank": 146,
+    "cd_id": "CD_I1002947",
+    "rank": 141,
     "rating": 339.8,
-    "name": "Jack Ginnivan",
-    "team": "HAW",
-    "games": 24.0
+    "name": "Paul Curtis",
+    "team": "NMFC",
+    "games": 20.0
    },
    {
     "cd_id": "CD_I294685",
@@ -73032,20 +73056,12 @@
     "games": 9.0
    },
    {
-    "cd_id": "CD_I997078",
-    "rank": 135,
+    "cd_id": "CD_I1017094",
+    "rank": 142,
     "rating": 339.5,
-    "name": "Mason Redman",
-    "team": "ESS",
-    "games": 16.0
-   },
-   {
-    "cd_id": "CD_I998134",
-    "rank": 150,
-    "rating": 338.3,
-    "name": "Josh Battle",
+    "name": "Connor Macdonald",
     "team": "HAW",
-    "games": 23.0
+    "games": 25.0
    },
    {
     "cd_id": "CD_I297504",
@@ -73056,12 +73072,12 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I295136",
-    "rank": 147,
-    "rating": 335.9,
-    "name": "Caleb Daniel",
-    "team": "NMFC",
-    "games": 23.0
+    "cd_id": "CD_I294469",
+    "rank": 149,
+    "rating": 336.6,
+    "name": "Aliir Aliir",
+    "team": "PORT",
+    "games": 22.0
    },
    {
     "cd_id": "CD_I992351",
@@ -73080,28 +73096,28 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I993107",
+    "cd_id": "CD_I994077",
+    "rank": 150,
+    "rating": 334.9,
+    "name": "Mabior Chol",
+    "team": "HAW",
+    "games": 20.0
+   },
+   {
+    "cd_id": "CD_I1012857",
+    "rank": 154,
+    "rating": 333.5,
+    "name": "Jack Ginnivan",
+    "team": "HAW",
+    "games": 24.0
+   },
+   {
+    "cd_id": "CD_I297354",
     "rank": 155,
-    "rating": 334.3,
-    "name": "Harry Himmelberg",
-    "team": "GWS",
-    "games": 23.0
-   },
-   {
-    "cd_id": "CD_I296324",
-    "rank": 157,
-    "rating": 334.2,
-    "name": "Jesse Hogan",
-    "team": "GWS",
-    "games": 9.0
-   },
-   {
-    "cd_id": "CD_I293884",
-    "rank": 158,
-    "rating": 333.3,
-    "name": "Jake Stringer",
-    "team": "GWS",
-    "games": 23.0
+    "rating": 333.5,
+    "name": "Karl Amon",
+    "team": "HAW",
+    "games": 20.0
    },
    {
     "cd_id": "CD_I994295",
@@ -73122,18 +73138,18 @@
    {
     "cd_id": "CD_I1027925",
     "rank": 159,
-    "rating": 332.6,
+    "rating": 331.3,
     "name": "Harvey Thomas",
     "team": "GWS",
     "games": 22.0
    },
    {
-    "cd_id": "CD_I1005144",
-    "rank": 161,
-    "rating": 331.6,
-    "name": "Massimo D'Ambrosio",
-    "team": "HAW",
-    "games": 25.0
+    "cd_id": "CD_I295136",
+    "rank": 158,
+    "rating": 330.5,
+    "name": "Caleb Daniel",
+    "team": "NMFC",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I296420",
@@ -73152,14 +73168,6 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I294469",
-    "rank": 159,
-    "rating": 329.6,
-    "name": "Aliir Aliir",
-    "team": "PORT",
-    "games": 22.0
-   },
-   {
     "cd_id": "CD_I1013974",
     "rank": 164,
     "rating": 329.0,
@@ -73168,12 +73176,12 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I296254",
-    "rank": 167,
-    "rating": 328.5,
-    "name": "Jarman Impey",
-    "team": "HAW",
-    "games": 23.0
+    "cd_id": "CD_I1008139",
+    "rank": 169,
+    "rating": 327.8,
+    "name": "Toby Bedford",
+    "team": "GWS",
+    "games": 17.0
    },
    {
     "cd_id": "CD_I1000981",
@@ -73184,36 +73192,12 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I1002227",
-    "rank": 166,
-    "rating": 327.3,
-    "name": "Jack Higgins",
-    "team": "STK",
-    "games": 16.0
-   },
-   {
     "cd_id": "CD_I996731",
     "rank": 165,
     "rating": 327.2,
     "name": "Charlie Curnow",
     "team": "SYD",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I1008139",
-    "rank": 172,
-    "rating": 326.7,
-    "name": "Toby Bedford",
-    "team": "GWS",
-    "games": 17.0
-   },
-   {
-    "cd_id": "CD_I1023477",
-    "rank": 165,
-    "rating": 326.6,
-    "name": "George Wardlaw",
-    "team": "NMFC",
-    "games": 16.0
    },
    {
     "cd_id": "CD_I998145",
@@ -73232,20 +73216,20 @@
     "games": 22.0
    },
    {
-    "cd_id": "CD_I1018018",
-    "rank": 170,
-    "rating": 325.4,
-    "name": "Cooper Sharman",
-    "team": "STK",
-    "games": 21.0
-   },
-   {
     "cd_id": "CD_I1017939",
     "rank": 169,
     "rating": 324.5,
     "name": "Ryley Sanders",
     "team": "WB",
     "games": 23.0
+   },
+   {
+    "cd_id": "CD_I1005144",
+    "rank": 175,
+    "rating": 323.4,
+    "name": "Massimo D'Ambrosio",
+    "team": "HAW",
+    "games": 25.0
    },
    {
     "cd_id": "CD_I297255",
@@ -73256,28 +73240,12 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I298289",
-    "rank": 175,
-    "rating": 322.3,
-    "name": "Peter Wright",
-    "team": "ESS",
-    "games": 18.0
-   },
-   {
     "cd_id": "CD_I1002222",
     "rank": 180,
     "rating": 322.0,
     "name": "James Worpel",
     "team": "GEEL",
     "games": 11.0
-   },
-   {
-    "cd_id": "CD_I1013462",
-    "rank": 176,
-    "rating": 321.5,
-    "name": "Jase Burgoyne",
-    "team": "PORT",
-    "games": 23.0
    },
    {
     "cd_id": "CD_I1020959",
@@ -73294,6 +73262,14 @@
     "name": "Lawson Humphries",
     "team": "GEEL",
     "games": 24.0
+   },
+   {
+    "cd_id": "CD_I1023477",
+    "rank": 182,
+    "rating": 320.5,
+    "name": "George Wardlaw",
+    "team": "NMFC",
+    "games": 16.0
    },
    {
     "cd_id": "CD_I998133",
@@ -73320,14 +73296,6 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I295584",
-    "rank": 180,
-    "rating": 317.8,
-    "name": "Bradley Hill",
-    "team": "STK",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1017109",
     "rank": 181,
     "rating": 316.8,
@@ -73342,6 +73310,30 @@
     "name": "Ryan Lester",
     "team": "BL",
     "games": 23.0
+   },
+   {
+    "cd_id": "CD_I1007124",
+    "rank": 190,
+    "rating": 316.2,
+    "name": "Conor Nash",
+    "team": "HAW",
+    "games": 10.0
+   },
+   {
+    "cd_id": "CD_I990290",
+    "rank": 189,
+    "rating": 316.2,
+    "name": "Tom Barrass",
+    "team": "HAW",
+    "games": 21.0
+   },
+   {
+    "cd_id": "CD_I1027875",
+    "rank": 189,
+    "rating": 315.7,
+    "name": "Darcy Wilson",
+    "team": "STK",
+    "games": 22.0
    },
    {
     "cd_id": "CD_I1023025",
@@ -73384,20 +73376,12 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I1009191",
-    "rank": 187,
-    "rating": 313.2,
-    "name": "Miles Bergman",
-    "team": "PORT",
-    "games": 16.0
-   },
-   {
-    "cd_id": "CD_I290838",
-    "rank": 190,
-    "rating": 312.7,
-    "name": "Jack Darling",
-    "team": "NMFC",
-    "games": 22.0
+    "cd_id": "CD_I1020650",
+    "rank": 194,
+    "rating": 311.7,
+    "name": "Darcy Jones",
+    "team": "GWS",
+    "games": 0.0
    },
    {
     "cd_id": "CD_I998659",
@@ -73408,20 +73392,28 @@
     "games": 26.0
    },
    {
+    "cd_id": "CD_I1002227",
+    "rank": 199,
+    "rating": 310.6,
+    "name": "Jack Higgins",
+    "team": "STK",
+    "games": 16.0
+   },
+   {
+    "cd_id": "CD_I1009191",
+    "rank": 202,
+    "rating": 309.9,
+    "name": "Miles Bergman",
+    "team": "PORT",
+    "games": 16.0
+   },
+   {
     "cd_id": "CD_I1036124",
     "rank": 201,
     "rating": 309.7,
     "name": "Tom McCarthy",
     "team": "WCE",
     "games": 22.0
-   },
-   {
-    "cd_id": "CD_I1007124",
-    "rank": 189,
-    "rating": 309.3,
-    "name": "Conor Nash",
-    "team": "HAW",
-    "games": 10.0
    },
    {
     "cd_id": "CD_I993903",
@@ -73448,12 +73440,20 @@
     "games": 21.0
    },
    {
-    "cd_id": "CD_I1005247",
-    "rank": 205,
-    "rating": 308.4,
-    "name": "Sam Taylor",
-    "team": "GWS",
-    "games": 12.0
+    "cd_id": "CD_I1024272",
+    "rank": 196,
+    "rating": 308.5,
+    "name": "Colby McKercher",
+    "team": "NMFC",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I290838",
+    "rank": 197,
+    "rating": 307.9,
+    "name": "Jack Darling",
+    "team": "NMFC",
+    "games": 22.0
    },
    {
     "cd_id": "CD_I294674",
@@ -73464,12 +73464,12 @@
     "games": 22.0
    },
    {
-    "cd_id": "CD_I994077",
-    "rank": 196,
-    "rating": 306.9,
-    "name": "Mabior Chol",
-    "team": "HAW",
-    "games": 20.0
+    "cd_id": "CD_I1018018",
+    "rank": 207,
+    "rating": 306.4,
+    "name": "Cooper Sharman",
+    "team": "STK",
+    "games": 21.0
    },
    {
     "cd_id": "CD_I295265",
@@ -73480,12 +73480,28 @@
     "games": 19.0
    },
    {
+    "cd_id": "CD_I1002253",
+    "rank": 209,
+    "rating": 305.7,
+    "name": "Kane Farrell",
+    "team": "PORT",
+    "games": 13.0
+   },
+   {
     "cd_id": "CD_I1000860",
     "rank": 210,
     "rating": 304.8,
     "name": "Lachie Schultz",
     "team": "COLL",
     "games": 22.0
+   },
+   {
+    "cd_id": "CD_I1023482",
+    "rank": 206,
+    "rating": 304.0,
+    "name": "Cam Mackenzie",
+    "team": "HAW",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I999326",
@@ -73504,36 +73520,12 @@
     "games": 21.0
    },
    {
-    "cd_id": "CD_I1024272",
-    "rank": 209,
-    "rating": 303.2,
-    "name": "Colby McKercher",
-    "team": "NMFC",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1019038",
-    "rank": 223,
-    "rating": 301.9,
+    "rank": 210,
+    "rating": 302.3,
     "name": "Aaron Cadman",
     "team": "GWS",
     "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1008239",
-    "rank": 212,
-    "rating": 301.3,
-    "name": "Joe Richards",
-    "team": "PORT",
-    "games": 20.0
-   },
-   {
-    "cd_id": "CD_I294318",
-    "rank": 213,
-    "rating": 301.2,
-    "name": "Ollie Wines",
-    "team": "PORT",
-    "games": 19.0
    },
    {
     "cd_id": "CD_I1016825",
@@ -73552,20 +73544,20 @@
     "games": 13.0
    },
    {
+    "cd_id": "CD_I1014038",
+    "rank": 214,
+    "rating": 300.7,
+    "name": "Callum Brown",
+    "team": "GWS",
+    "games": 18.0
+   },
+   {
     "cd_id": "CD_I298409",
     "rank": 213,
     "rating": 300.3,
     "name": "Alex Pearce",
     "team": "FRE",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I295340",
-    "rank": 218,
-    "rating": 299.5,
-    "name": "Mason Wood",
-    "team": "STK",
-    "games": 20.0
    },
    {
     "cd_id": "CD_I991773",
@@ -73584,11 +73576,43 @@
     "games": 20.0
    },
    {
+    "cd_id": "CD_I298289",
+    "rank": 216,
+    "rating": 298.2,
+    "name": "Peter Wright",
+    "team": "ESS",
+    "games": 18.0
+   },
+   {
+    "cd_id": "CD_I1002251",
+    "rank": 217,
+    "rating": 297.9,
+    "name": "Brent Daniels",
+    "team": "GWS",
+    "games": 10.0
+   },
+   {
+    "cd_id": "CD_I294318",
+    "rank": 219,
+    "rating": 296.9,
+    "name": "Ollie Wines",
+    "team": "PORT",
+    "games": 19.0
+   },
+   {
     "cd_id": "CD_I997100",
     "rank": 229,
     "rating": 296.8,
     "name": "Will Hayward",
     "team": "CARL",
+    "games": 21.0
+   },
+   {
+    "cd_id": "CD_I1023515",
+    "rank": 220,
+    "rating": 296.5,
+    "name": "Archie Roberts",
+    "team": "ESS",
     "games": 21.0
    },
    {
@@ -73616,17 +73640,33 @@
     "games": 19.0
    },
    {
-    "cd_id": "CD_I1023515",
+    "cd_id": "CD_I1006135",
+    "rank": 223,
+    "rating": 294.9,
+    "name": "Xavier O'Halloran",
+    "team": "GWS",
+    "games": 14.0
+   },
+   {
+    "cd_id": "CD_I1000963",
     "rank": 226,
-    "rating": 295.5,
-    "name": "Archie Roberts",
-    "team": "ESS",
-    "games": 21.0
+    "rating": 294.8,
+    "name": "Harry Morrison",
+    "team": "HAW",
+    "games": 15.0
+   },
+   {
+    "cd_id": "CD_I296324",
+    "rank": 227,
+    "rating": 294.1,
+    "name": "Jesse Hogan",
+    "team": "GWS",
+    "games": 9.0
    },
    {
     "cd_id": "CD_I1023270",
     "rank": 227,
-    "rating": 293.5,
+    "rating": 293.3,
     "name": "Marcus Windhager",
     "team": "STK",
     "games": 23.0
@@ -73640,20 +73680,20 @@
     "games": 6.0
    },
    {
-    "cd_id": "CD_I1004364",
-    "rank": 228,
-    "rating": 292.5,
-    "name": "Liam Ryan",
-    "team": "STK",
-    "games": 17.0
+    "cd_id": "CD_I1008239",
+    "rank": 229,
+    "rating": 292.3,
+    "name": "Joe Richards",
+    "team": "PORT",
+    "games": 20.0
    },
    {
-    "cd_id": "CD_I1006135",
-    "rank": 238,
-    "rating": 292.4,
-    "name": "Xavier O'Halloran",
-    "team": "GWS",
-    "games": 14.0
+    "cd_id": "CD_I295340",
+    "rank": 232,
+    "rating": 290.6,
+    "name": "Mason Wood",
+    "team": "STK",
+    "games": 20.0
    },
    {
     "cd_id": "CD_I1017720",
@@ -73672,6 +73712,14 @@
     "games": 22.0
    },
    {
+    "cd_id": "CD_I1011659",
+    "rank": 234,
+    "rating": 289.8,
+    "name": "Tom Powell",
+    "team": "NMFC",
+    "games": 8.0
+   },
+   {
     "cd_id": "CD_I1028513",
     "rank": 230,
     "rating": 289.7,
@@ -73680,12 +73728,12 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I1002253",
-    "rank": 233,
-    "rating": 289.4,
-    "name": "Kane Farrell",
-    "team": "PORT",
-    "games": 13.0
+    "cd_id": "CD_I1006103",
+    "rank": 235,
+    "rating": 289.5,
+    "name": "Jye Caldwell",
+    "team": "ESS",
+    "games": 17.0
    },
    {
     "cd_id": "CD_I994185",
@@ -73696,20 +73744,20 @@
     "games": 22.0
    },
    {
+    "cd_id": "CD_I1013462",
+    "rank": 238,
+    "rating": 289.1,
+    "name": "Jase Burgoyne",
+    "team": "PORT",
+    "games": 23.0
+   },
+   {
     "cd_id": "CD_I298264",
     "rank": 236,
     "rating": 288.9,
     "name": "Ed Langdon",
     "team": "MELB",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I1028495",
-    "rank": 237,
-    "rating": 288.7,
-    "name": "Finn O'Sullivan",
-    "team": "NMFC",
-    "games": 19.0
    },
    {
     "cd_id": "CD_I993940",
@@ -73728,12 +73776,12 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I1017094",
-    "rank": 227,
-    "rating": 285.5,
-    "name": "Connor Macdonald",
-    "team": "HAW",
-    "games": 25.0
+    "cd_id": "CD_I1023272",
+    "rank": 243,
+    "rating": 287.0,
+    "name": "Mitch Owens",
+    "team": "STK",
+    "games": 20.0
    },
    {
     "cd_id": "CD_I1006144",
@@ -73742,14 +73790,6 @@
     "name": "Ben King",
     "team": "GCFC",
     "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1001299",
-    "rank": 241,
-    "rating": 284.5,
-    "name": "Connor Rozee",
-    "team": "PORT",
-    "games": 2.0
    },
    {
     "cd_id": "CD_I1004870",
@@ -73768,20 +73808,20 @@
     "games": 24.0
    },
    {
+    "cd_id": "CD_I1028495",
+    "rank": 244,
+    "rating": 282.9,
+    "name": "Finn O'Sullivan",
+    "team": "NMFC",
+    "games": 19.0
+   },
+   {
     "cd_id": "CD_I295203",
     "rank": 242,
     "rating": 282.2,
     "name": "Nathan Broad",
     "team": "RICH",
     "games": 21.0
-   },
-   {
-    "cd_id": "CD_I1023272",
-    "rank": 249,
-    "rating": 280.9,
-    "name": "Mitch Owens",
-    "team": "STK",
-    "games": 20.0
    },
    {
     "cd_id": "CD_I1000953",
@@ -73816,20 +73856,12 @@
     "games": 9.0
    },
    {
-    "cd_id": "CD_I1000963",
-    "rank": 238,
-    "rating": 278.5,
-    "name": "Harry Morrison",
-    "team": "HAW",
-    "games": 15.0
-   },
-   {
-    "cd_id": "CD_I1001017",
-    "rank": 251,
-    "rating": 278.4,
-    "name": "Nick Larkey",
-    "team": "NMFC",
-    "games": 23.0
+    "cd_id": "CD_I1004364",
+    "rank": 255,
+    "rating": 278.0,
+    "name": "Liam Ryan",
+    "team": "STK",
+    "games": 17.0
    },
    {
     "cd_id": "CD_I295342",
@@ -73872,6 +73904,22 @@
     "games": 17.0
    },
    {
+    "cd_id": "CD_I991930",
+    "rank": 268,
+    "rating": 273.0,
+    "name": "Darcy Byrne-Jones",
+    "team": "PORT",
+    "games": 22.0
+   },
+   {
+    "cd_id": "CD_I1012013",
+    "rank": 263,
+    "rating": 272.6,
+    "name": "Nic Martin",
+    "team": "ESS",
+    "games": 0.0
+   },
+   {
     "cd_id": "CD_I997033",
     "rank": 260,
     "rating": 272.1,
@@ -73886,22 +73934,6 @@
     "name": "Judd McVee",
     "team": "FRE",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I1028554",
-    "rank": 258,
-    "rating": 271.6,
-    "name": "Isaac Kako",
-    "team": "ESS",
-    "games": 15.0
-   },
-   {
-    "cd_id": "CD_I1008550",
-    "rank": 256,
-    "rating": 270.0,
-    "name": "Will Day",
-    "team": "HAW",
-    "games": 13.0
    },
    {
     "cd_id": "CD_I1014026",
@@ -73920,28 +73952,12 @@
     "games": 21.0
    },
    {
-    "cd_id": "CD_I1027875",
-    "rank": 266,
-    "rating": 268.3,
-    "name": "Darcy Wilson",
-    "team": "STK",
-    "games": 22.0
-   },
-   {
     "cd_id": "CD_I1028019",
     "rank": 262,
     "rating": 268.2,
     "name": "Logan Morris",
     "team": "BL",
     "games": 26.0
-   },
-   {
-    "cd_id": "CD_I991930",
-    "rank": 263,
-    "rating": 267.9,
-    "name": "Darcy Byrne-Jones",
-    "team": "PORT",
-    "games": 22.0
    },
    {
     "cd_id": "CD_I998205",
@@ -73958,6 +73974,14 @@
     "name": "Reilly O'Brien",
     "team": "ADEL",
     "games": 2.0
+   },
+   {
+    "cd_id": "CD_I1001017",
+    "rank": 272,
+    "rating": 264.9,
+    "name": "Nick Larkey",
+    "team": "NMFC",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I992049",
@@ -74009,19 +74033,11 @@
    },
    {
     "cd_id": "CD_I1006096",
-    "rank": 271,
+    "rank": 276,
     "rating": 263.3,
     "name": "Xavier Duursma",
     "team": "ESS",
     "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1011659",
-    "rank": 272,
-    "rating": 263.1,
-    "name": "Tom Powell",
-    "team": "NMFC",
-    "games": 8.0
    },
    {
     "cd_id": "CD_I291790",
@@ -74032,20 +74048,20 @@
     "games": 5.0
    },
    {
-    "cd_id": "CD_I1023482",
-    "rank": 270,
-    "rating": 261.7,
-    "name": "Cam Mackenzie",
-    "team": "HAW",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1008893",
     "rank": 281,
     "rating": 261.2,
     "name": "Harrison Petty",
     "team": "MELB",
     "games": 20.0
+   },
+   {
+    "cd_id": "CD_I1015781",
+    "rank": 280,
+    "rating": 261.2,
+    "name": "Charlie Comben",
+    "team": "NMFC",
+    "games": 22.0
    },
    {
     "cd_id": "CD_I1027821",
@@ -74056,20 +74072,20 @@
     "games": 21.0
    },
    {
+    "cd_id": "CD_I1028554",
+    "rank": 280,
+    "rating": 259.9,
+    "name": "Isaac Kako",
+    "team": "ESS",
+    "games": 15.0
+   },
+   {
     "cd_id": "CD_I290627",
     "rank": 279,
     "rating": 259.2,
     "name": "Dion Prestia",
     "team": "RICH",
     "games": 17.0
-   },
-   {
-    "cd_id": "CD_I1009386",
-    "rank": 282,
-    "rating": 258.7,
-    "name": "Jaxon Prior",
-    "team": "ESS",
-    "games": 22.0
    },
    {
     "cd_id": "CD_I1029416",
@@ -74088,20 +74104,20 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1015781",
-    "rank": 284,
-    "rating": 258.4,
-    "name": "Charlie Comben",
-    "team": "NMFC",
-    "games": 22.0
+    "cd_id": "CD_I1001028",
+    "rank": 281,
+    "rating": 258.5,
+    "name": "Jack Silvagni",
+    "team": "STK",
+    "games": 23.0
    },
    {
-    "cd_id": "CD_I1004848",
-    "rank": 285,
-    "rating": 258.3,
-    "name": "Dylan Stephens",
-    "team": "NMFC",
-    "games": 23.0
+    "cd_id": "CD_I1011583",
+    "rank": 282,
+    "rating": 257.5,
+    "name": "Lachie Jones",
+    "team": "PORT",
+    "games": 20.0
    },
    {
     "cd_id": "CD_I1007102",
@@ -74136,20 +74152,12 @@
     "games": 12.0
    },
    {
-    "cd_id": "CD_I1014038",
-    "rank": 290,
-    "rating": 252.9,
-    "name": "Callum Brown",
-    "team": "GWS",
-    "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1006103",
-    "rank": 294,
-    "rating": 252.8,
-    "name": "Jye Caldwell",
+    "cd_id": "CD_I1009386",
+    "rank": 285,
+    "rating": 253.2,
+    "name": "Jaxon Prior",
     "team": "ESS",
-    "games": 17.0
+    "games": 22.0
    },
    {
     "cd_id": "CD_I1017065",
@@ -74192,14 +74200,6 @@
     "games": 22.0
    },
    {
-    "cd_id": "CD_I1015873",
-    "rank": 298,
-    "rating": 250.2,
-    "name": "Archie Perkins",
-    "team": "ESS",
-    "games": 16.0
-   },
-   {
     "cd_id": "CD_I999321",
     "rank": 291,
     "rating": 250.2,
@@ -74225,26 +74225,26 @@
    },
    {
     "cd_id": "CD_I1023784",
-    "rank": 299,
-    "rating": 248.8,
+    "rank": 294,
+    "rating": 249.1,
     "name": "Anthony Caminiti",
     "team": "STK",
     "games": 18.0
    },
    {
-    "cd_id": "CD_I1011583",
-    "rank": 302,
-    "rating": 248.1,
-    "name": "Lachie Jones",
-    "team": "PORT",
-    "games": 20.0
+    "cd_id": "CD_I998114",
+    "rank": 294,
+    "rating": 247.9,
+    "name": "Jack Scrimshaw",
+    "team": "HAW",
+    "games": 6.0
    },
    {
-    "cd_id": "CD_I1027790",
-    "rank": 304,
-    "rating": 247.1,
-    "name": "Hugo Garcia",
-    "team": "STK",
+    "cd_id": "CD_I1004848",
+    "rank": 295,
+    "rating": 247.6,
+    "name": "Dylan Stephens",
+    "team": "NMFC",
     "games": 23.0
    },
    {
@@ -74262,14 +74262,6 @@
     "name": "Edward Allan",
     "team": "COLL",
     "games": 19.0
-   },
-   {
-    "cd_id": "CD_I998484",
-    "rank": 305,
-    "rating": 245.4,
-    "name": "Cameron Zurhaar",
-    "team": "NMFC",
-    "games": 23.0
    },
    {
     "cd_id": "CD_I1024982",
@@ -74304,6 +74296,22 @@
     "games": 8.0
    },
    {
+    "cd_id": "CD_I298630",
+    "rank": 299,
+    "rating": 242.0,
+    "name": "Kyle Langford",
+    "team": "ESS",
+    "games": 19.0
+   },
+   {
+    "cd_id": "CD_I1015873",
+    "rank": 301,
+    "rating": 241.5,
+    "name": "Archie Perkins",
+    "team": "ESS",
+    "games": 16.0
+   },
+   {
     "cd_id": "CD_I1007099",
     "rank": 308,
     "rating": 241.1,
@@ -74328,27 +74336,19 @@
     "games": 18.0
    },
    {
+    "cd_id": "CD_I1032629",
+    "rank": 310,
+    "rating": 238.7,
+    "name": "Joe Fonti",
+    "team": "GWS",
+    "games": 22.0
+   },
+   {
     "cd_id": "CD_I1023167",
     "rank": 314,
     "rating": 238.0,
     "name": "Brady Hough",
     "team": "WCE",
-    "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1010174",
-    "rank": 310,
-    "rating": 237.7,
-    "name": "Mitch Georgiades",
-    "team": "PORT",
-    "games": 21.0
-   },
-   {
-    "cd_id": "CD_I1008510",
-    "rank": 311,
-    "rating": 237.6,
-    "name": "Corey Durdin",
-    "team": "PORT",
     "games": 23.0
    },
    {
@@ -74360,11 +74360,11 @@
     "games": 12.0
    },
    {
-    "cd_id": "CD_I1012817",
-    "rank": 314,
-    "rating": 235.7,
-    "name": "Zach Reid",
-    "team": "ESS",
+    "cd_id": "CD_I998484",
+    "rank": 313,
+    "rating": 236.7,
+    "name": "Cameron Zurhaar",
+    "team": "NMFC",
     "games": 23.0
    },
    {
@@ -74400,28 +74400,12 @@
     "games": 24.0
    },
    {
-    "cd_id": "CD_I1031988",
-    "rank": 319,
-    "rating": 233.0,
-    "name": "Cooper Trembath",
-    "team": "NMFC",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I993905",
     "rank": 319,
     "rating": 232.8,
     "name": "Callum Mills",
     "team": "SYD",
     "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1032629",
-    "rank": 325,
-    "rating": 232.6,
-    "name": "Joe Fonti",
-    "team": "GWS",
-    "games": 22.0
    },
    {
     "cd_id": "CD_I290307",
@@ -74432,20 +74416,12 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I998215",
-    "rank": 323,
-    "rating": 230.6,
-    "name": "Will Setterfield",
-    "team": "ESS",
-    "games": 11.0
-   },
-   {
-    "cd_id": "CD_I1008123",
-    "rank": 330,
-    "rating": 230.3,
-    "name": "Jake Riccardi",
-    "team": "GWS",
-    "games": 9.0
+    "cd_id": "CD_I1019938",
+    "rank": 320,
+    "rating": 231.0,
+    "name": "Logan Evans",
+    "team": "PORT",
+    "games": 19.0
    },
    {
     "cd_id": "CD_I1023640",
@@ -74454,22 +74430,6 @@
     "name": "Koltyn Tholstrup",
     "team": "MELB",
     "games": 24.0
-   },
-   {
-    "cd_id": "CD_I997933",
-    "rank": 324,
-    "rating": 229.3,
-    "name": "Griffin Logue",
-    "team": "NMFC",
-    "games": 16.0
-   },
-   {
-    "cd_id": "CD_I1027899",
-    "rank": 325,
-    "rating": 229.2,
-    "name": "Nate Caddy",
-    "team": "ESS",
-    "games": 22.0
    },
    {
     "cd_id": "CD_I1017255",
@@ -74486,6 +74446,14 @@
     "name": "Jake Melksham",
     "team": "MELB",
     "games": 7.0
+   },
+   {
+    "cd_id": "CD_I296355",
+    "rank": 326,
+    "rating": 228.8,
+    "name": "Luke McDonald",
+    "team": "NMFC",
+    "games": 18.0
    },
    {
     "cd_id": "CD_I280317",
@@ -74512,6 +74480,22 @@
     "games": 20.0
    },
    {
+    "cd_id": "CD_I298280",
+    "rank": 325,
+    "rating": 225.4,
+    "name": "Jayden Laverde",
+    "team": "GWS",
+    "games": 19.0
+   },
+   {
+    "cd_id": "CD_I1002220",
+    "rank": 327,
+    "rating": 224.8,
+    "name": "Esava Ratugolea",
+    "team": "PORT",
+    "games": 8.0
+   },
+   {
     "cd_id": "CD_I1002347",
     "rank": 327,
     "rating": 223.1,
@@ -74520,12 +74504,28 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I298280",
-    "rank": 336,
+    "cd_id": "CD_I1010174",
+    "rank": 328,
     "rating": 222.9,
-    "name": "Jayden Laverde",
-    "team": "GWS",
-    "games": 19.0
+    "name": "Mitch Georgiades",
+    "team": "PORT",
+    "games": 21.0
+   },
+   {
+    "cd_id": "CD_I993817",
+    "rank": 330,
+    "rating": 222.2,
+    "name": "Darcy Parish",
+    "team": "ESS",
+    "games": 14.0
+   },
+   {
+    "cd_id": "CD_I1008510",
+    "rank": 331,
+    "rating": 222.1,
+    "name": "Corey Durdin",
+    "team": "PORT",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I294596",
@@ -74536,28 +74536,28 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I296355",
-    "rank": 332,
-    "rating": 220.2,
-    "name": "Luke McDonald",
-    "team": "NMFC",
-    "games": 18.0
+    "cd_id": "CD_I1005326",
+    "rank": 334,
+    "rating": 220.1,
+    "name": "Jackson Mead",
+    "team": "PORT",
+    "games": 10.0
    },
    {
-    "cd_id": "CD_I298630",
-    "rank": 333,
-    "rating": 219.6,
-    "name": "Kyle Langford",
-    "team": "ESS",
-    "games": 19.0
-   },
-   {
-    "cd_id": "CD_I296347",
-    "rank": 341,
-    "rating": 217.6,
-    "name": "Josh Kelly",
+    "cd_id": "CD_I1015777",
+    "rank": 334,
+    "rating": 218.5,
+    "name": "Ryan Angwin",
     "team": "GWS",
-    "games": 0.0
+    "games": 20.0
+   },
+   {
+    "cd_id": "CD_I993799",
+    "rank": 336,
+    "rating": 218.4,
+    "name": "Brayden Fiorini",
+    "team": "ESS",
+    "games": 2.0
    },
    {
     "cd_id": "CD_I1018433",
@@ -74576,6 +74576,14 @@
     "games": 13.0
    },
    {
+    "cd_id": "CD_I1027899",
+    "rank": 339,
+    "rating": 216.4,
+    "name": "Nate Caddy",
+    "team": "ESS",
+    "games": 22.0
+   },
+   {
     "cd_id": "CD_I291849",
     "rank": 337,
     "rating": 215.9,
@@ -74584,12 +74592,20 @@
     "games": 10.0
    },
    {
-    "cd_id": "CD_I1019938",
-    "rank": 340,
-    "rating": 215.4,
-    "name": "Logan Evans",
-    "team": "PORT",
-    "games": 19.0
+    "cd_id": "CD_I1031988",
+    "rank": 338,
+    "rating": 214.9,
+    "name": "Cooper Trembath",
+    "team": "NMFC",
+    "games": 23.0
+   },
+   {
+    "cd_id": "CD_I298421",
+    "rank": 342,
+    "rating": 214.7,
+    "name": "Jade Gresham",
+    "team": "ESS",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I996554",
@@ -74624,14 +74640,6 @@
     "games": 16.0
    },
    {
-    "cd_id": "CD_I1002264",
-    "rank": 342,
-    "rating": 213.1,
-    "name": "Hunter Clark",
-    "team": "STK",
-    "games": 7.0
-   },
-   {
     "cd_id": "CD_I297907",
     "rank": 349,
     "rating": 212.9,
@@ -74648,20 +74656,28 @@
     "games": 9.0
    },
    {
+    "cd_id": "CD_I1008123",
+    "rank": 347,
+    "rating": 209.9,
+    "name": "Jake Riccardi",
+    "team": "GWS",
+    "games": 9.0
+   },
+   {
+    "cd_id": "CD_I291969",
+    "rank": 348,
+    "rating": 209.8,
+    "name": "Stephen Coniglio",
+    "team": "GWS",
+    "games": 21.0
+   },
+   {
     "cd_id": "CD_I1017122",
     "rank": 348,
     "rating": 208.8,
     "name": "Blake Howes",
     "team": "MELB",
     "games": 20.0
-   },
-   {
-    "cd_id": "CD_I993799",
-    "rank": 351,
-    "rating": 208.4,
-    "name": "Brayden Fiorini",
-    "team": "ESS",
-    "games": 2.0
    },
    {
     "cd_id": "CD_I1028560",
@@ -74672,12 +74688,36 @@
     "games": 27.0
    },
    {
-    "cd_id": "CD_I1028196",
-    "rank": 357,
-    "rating": 205.2,
-    "name": "Lachlan Blakiston",
-    "team": "ESS",
-    "games": 17.0
+    "cd_id": "CD_I997933",
+    "rank": 351,
+    "rating": 207.3,
+    "name": "Griffin Logue",
+    "team": "NMFC",
+    "games": 16.0
+   },
+   {
+    "cd_id": "CD_I1000887",
+    "rank": 354,
+    "rating": 206.2,
+    "name": "Mitch Lewis",
+    "team": "HAW",
+    "games": 24.0
+   },
+   {
+    "cd_id": "CD_I1011994",
+    "rank": 354,
+    "rating": 205.1,
+    "name": "Ryan Byrnes",
+    "team": "STK",
+    "games": 15.0
+   },
+   {
+    "cd_id": "CD_I296347",
+    "rank": 356,
+    "rating": 204.8,
+    "name": "Josh Kelly",
+    "team": "GWS",
+    "games": 0.0
    },
    {
     "cd_id": "CD_I998782",
@@ -74688,12 +74728,12 @@
     "games": 25.0
    },
    {
-    "cd_id": "CD_I1005326",
-    "rank": 358,
-    "rating": 203.4,
-    "name": "Jackson Mead",
-    "team": "PORT",
-    "games": 10.0
+    "cd_id": "CD_I1008550",
+    "rank": 360,
+    "rating": 202.6,
+    "name": "Will Day",
+    "team": "HAW",
+    "games": 13.0
    },
    {
     "cd_id": "CD_I1017700",
@@ -74718,14 +74758,6 @@
     "name": "Changkuoth Jiath",
     "team": "MELB",
     "games": 16.0
-   },
-   {
-    "cd_id": "CD_I1028529",
-    "rank": 359,
-    "rating": 201.0,
-    "name": "Joe Berry",
-    "team": "PORT",
-    "games": 23.0
    },
    {
     "cd_id": "CD_I1031913",
@@ -74760,20 +74792,20 @@
     "games": 15.0
    },
    {
-    "cd_id": "CD_I1002220",
-    "rank": 363,
-    "rating": 199.8,
-    "name": "Esava Ratugolea",
-    "team": "PORT",
-    "games": 8.0
-   },
-   {
     "cd_id": "CD_I993902",
     "rank": 364,
     "rating": 199.6,
     "name": "Matt Flynn",
     "team": "WCE",
     "games": 4.0
+   },
+   {
+    "cd_id": "CD_I1012817",
+    "rank": 367,
+    "rating": 199.2,
+    "name": "Zach Reid",
+    "team": "ESS",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I290826",
@@ -74792,6 +74824,14 @@
     "games": 20.0
    },
    {
+    "cd_id": "CD_I1028196",
+    "rank": 369,
+    "rating": 196.2,
+    "name": "Lachlan Blakiston",
+    "team": "ESS",
+    "games": 17.0
+   },
+   {
     "cd_id": "CD_I1013257",
     "rank": 367,
     "rating": 195.5,
@@ -74806,22 +74846,6 @@
     "name": "Jeremy Sharp",
     "team": "FRE",
     "games": 2.0
-   },
-   {
-    "cd_id": "CD_I291969",
-    "rank": 369,
-    "rating": 194.4,
-    "name": "Stephen Coniglio",
-    "team": "GWS",
-    "games": 21.0
-   },
-   {
-    "cd_id": "CD_I1012013",
-    "rank": 368,
-    "rating": 193.8,
-    "name": "Nic Martin",
-    "team": "ESS",
-    "games": 0.0
    },
    {
     "cd_id": "CD_I993953",
@@ -74848,6 +74872,14 @@
     "games": 21.0
    },
    {
+    "cd_id": "CD_I1002143",
+    "rank": 374,
+    "rating": 189.8,
+    "name": "Ben McKay",
+    "team": "ESS",
+    "games": 15.0
+   },
+   {
     "cd_id": "CD_I1021031",
     "rank": 373,
     "rating": 188.1,
@@ -74872,28 +74904,12 @@
     "games": 2.0
    },
    {
-    "cd_id": "CD_I298421",
-    "rank": 376,
-    "rating": 185.4,
-    "name": "Jade Gresham",
-    "team": "ESS",
-    "games": 7.0
-   },
-   {
     "cd_id": "CD_I296190",
     "rank": 381,
     "rating": 185.3,
     "name": "Jack Martin",
     "team": "GEEL",
     "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1015777",
-    "rank": 377,
-    "rating": 183.5,
-    "name": "Ryan Angwin",
-    "team": "GWS",
-    "games": 20.0
    },
    {
     "cd_id": "CD_I1017754",
@@ -74912,20 +74928,20 @@
     "games": 23.0
    },
    {
-    "cd_id": "CD_I1001028",
-    "rank": 376,
-    "rating": 181.0,
-    "name": "Jack Silvagni",
-    "team": "STK",
-    "games": 23.0
-   },
-   {
     "cd_id": "CD_I1009317",
     "rank": 370,
     "rating": 180.9,
     "name": "Bruce Reville",
     "team": "BL",
     "games": 18.0
+   },
+   {
+    "cd_id": "CD_I1020137",
+    "rank": 383,
+    "rating": 180.6,
+    "name": "Mattaes Phillipou",
+    "team": "STK",
+    "games": 21.0
    },
    {
     "cd_id": "CD_I1012862",
@@ -74968,6 +74984,14 @@
     "games": 6.0
    },
    {
+    "cd_id": "CD_I294508",
+    "rank": 390,
+    "rating": 177.7,
+    "name": "Aidan Corr",
+    "team": "NMFC",
+    "games": 16.0
+   },
+   {
     "cd_id": "CD_I1015370",
     "rank": 388,
     "rating": 175.4,
@@ -74982,6 +75006,14 @@
     "name": "Leonardo Lombard",
     "team": "GCFC",
     "games": 23.0
+   },
+   {
+    "cd_id": "CD_I998215",
+    "rank": 390,
+    "rating": 174.7,
+    "name": "Will Setterfield",
+    "team": "ESS",
+    "games": 11.0
    },
    {
     "cd_id": "CD_I1017114",
@@ -75014,22 +75046,6 @@
     "name": "Karl Worner",
     "team": "FRE",
     "games": 27.0
-   },
-   {
-    "cd_id": "CD_I294508",
-    "rank": 395,
-    "rating": 169.6,
-    "name": "Aidan Corr",
-    "team": "NMFC",
-    "games": 16.0
-   },
-   {
-    "cd_id": "CD_I993817",
-    "rank": 400,
-    "rating": 168.3,
-    "name": "Darcy Parish",
-    "team": "ESS",
-    "games": 14.0
    },
    {
     "cd_id": "CD_I1002401",
@@ -75080,22 +75096,6 @@
     "games": 27.0
    },
    {
-    "cd_id": "CD_I1011994",
-    "rank": 397,
-    "rating": 163.2,
-    "name": "Ryan Byrnes",
-    "team": "STK",
-    "games": 15.0
-   },
-   {
-    "cd_id": "CD_I1002282",
-    "rank": 405,
-    "rating": 162.3,
-    "name": "Charlie Spargo",
-    "team": "NMFC",
-    "games": 19.0
-   },
-   {
     "cd_id": "CD_I1008230",
     "rank": 408,
     "rating": 162.1,
@@ -75136,12 +75136,28 @@
     "games": 21.0
    },
    {
+    "cd_id": "CD_I1011954",
+    "rank": 407,
+    "rating": 159.6,
+    "name": "Nick Bryan",
+    "team": "ESS",
+    "games": 13.0
+   },
+   {
     "cd_id": "CD_I997316",
     "rank": 406,
     "rating": 159.4,
     "name": "Lewis Young",
     "team": "CARL",
     "games": 14.0
+   },
+   {
+    "cd_id": "CD_I1002264",
+    "rank": 406,
+    "rating": 159.2,
+    "name": "Hunter Clark",
+    "team": "STK",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I1013268",
@@ -75160,12 +75176,28 @@
     "games": 25.0
    },
    {
+    "cd_id": "CD_I1004034",
+    "rank": 410,
+    "rating": 158.6,
+    "name": "Brandon Zerk-Thatcher",
+    "team": "PORT",
+    "games": 4.0
+   },
+   {
     "cd_id": "CD_I291978",
     "rank": 396,
     "rating": 157.4,
     "name": "Harry Cunningham",
     "team": "SYD",
     "games": 14.0
+   },
+   {
+    "cd_id": "CD_I1028529",
+    "rank": 412,
+    "rating": 157.3,
+    "name": "Joe Berry",
+    "team": "PORT",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I1009029",
@@ -75176,19 +75208,19 @@
     "games": 19.0
    },
    {
-    "cd_id": "CD_I1004530",
-    "rank": 413,
-    "rating": 156.1,
-    "name": "Jacob Wehr",
-    "team": "PORT",
-    "games": 17.0
-   },
-   {
     "cd_id": "CD_I1021013",
     "rank": 413,
     "rating": 155.1,
     "name": "Ned Moyle",
     "team": "GCFC",
+    "games": 16.0
+   },
+   {
+    "cd_id": "CD_I1032042",
+    "rank": 418,
+    "rating": 154.9,
+    "name": "Phoenix Gothard",
+    "team": "GWS",
     "games": 16.0
    },
    {
@@ -75216,8 +75248,16 @@
     "games": 7.0
    },
    {
+    "cd_id": "CD_I1008312",
+    "rank": 420,
+    "rating": 151.2,
+    "name": "Liam Stocker",
+    "team": "STK",
+    "games": 18.0
+   },
+   {
     "cd_id": "CD_I1023530",
-    "rank": 419,
+    "rank": 418,
     "rating": 150.8,
     "name": "Jacob Konstanty",
     "team": "NMFC",
@@ -75238,14 +75278,6 @@
     "name": "Milan Murdock",
     "team": "WCE",
     "games": 20.0
-   },
-   {
-    "cd_id": "CD_I1011954",
-    "rank": 423,
-    "rating": 148.3,
-    "name": "Nick Bryan",
-    "team": "ESS",
-    "games": 13.0
    },
    {
     "cd_id": "CD_I1008747",
@@ -75272,44 +75304,20 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1002143",
-    "rank": 429,
-    "rating": 141.3,
-    "name": "Ben McKay",
-    "team": "ESS",
-    "games": 15.0
-   },
-   {
-    "cd_id": "CD_I1020137",
-    "rank": 420,
-    "rating": 141.3,
-    "name": "Mattaes Phillipou",
-    "team": "STK",
-    "games": 21.0
-   },
-   {
-    "cd_id": "CD_I1017128",
-    "rank": 432,
-    "rating": 140.2,
-    "name": "Dante Visentini",
-    "team": "PORT",
-    "games": 15.0
-   },
-   {
-    "cd_id": "CD_I1032100",
-    "rank": 415,
-    "rating": 140.1,
-    "name": "Calsher Dear",
+    "cd_id": "CD_I1001024",
+    "rank": 426,
+    "rating": 140.7,
+    "name": "Ned Reeves",
     "team": "HAW",
-    "games": 5.0
+    "games": 15.0
    },
    {
-    "cd_id": "CD_I1032042",
-    "rank": 424,
-    "rating": 139.9,
-    "name": "Phoenix Gothard",
-    "team": "GWS",
-    "games": 16.0
+    "cd_id": "CD_I1002138",
+    "rank": 427,
+    "rating": 140.6,
+    "name": "Toby Pink",
+    "team": "NMFC",
+    "games": 5.0
    },
    {
     "cd_id": "CD_I296269",
@@ -75320,12 +75328,12 @@
     "games": 16.0
    },
    {
-    "cd_id": "CD_I1005988",
-    "rank": 423,
-    "rating": 138.4,
-    "name": "Liam Henry",
-    "team": "STK",
-    "games": 8.0
+    "cd_id": "CD_I1008691",
+    "rank": 433,
+    "rating": 138.9,
+    "name": "Leek Aleer",
+    "team": "GWS",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I281085",
@@ -75336,12 +75344,12 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1008691",
-    "rank": 427,
-    "rating": 137.0,
-    "name": "Leek Aleer",
-    "team": "GWS",
-    "games": 7.0
+    "cd_id": "CD_I1002282",
+    "rank": 433,
+    "rating": 136.0,
+    "name": "Charlie Spargo",
+    "team": "NMFC",
+    "games": 19.0
    },
    {
     "cd_id": "CD_I1011558",
@@ -75352,20 +75360,20 @@
     "games": 27.0
    },
    {
+    "cd_id": "CD_I1004095",
+    "rank": 435,
+    "rating": 134.7,
+    "name": "Jack Lukosius",
+    "team": "PORT",
+    "games": 8.0
+   },
+   {
     "cd_id": "CD_I993979",
-    "rank": 442,
+    "rank": 437,
     "rating": 133.4,
     "name": "Sam Powell-Pepper",
     "team": "PORT",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1023625",
-    "rank": 444,
-    "rating": 133.0,
-    "name": "Riley Hardeman",
-    "team": "NMFC",
-    "games": 7.0
    },
    {
     "cd_id": "CD_I297899",
@@ -75408,46 +75416,6 @@
     "games": 7.0
    },
    {
-    "cd_id": "CD_I1008312",
-    "rank": 428,
-    "rating": 131.4,
-    "name": "Liam Stocker",
-    "team": "STK",
-    "games": 18.0
-   },
-   {
-    "cd_id": "CD_I1002138",
-    "rank": 447,
-    "rating": 129.8,
-    "name": "Toby Pink",
-    "team": "NMFC",
-    "games": 5.0
-   },
-   {
-    "cd_id": "CD_I1028563",
-    "rank": 448,
-    "rating": 129.8,
-    "name": "Christian Moraes",
-    "team": "PORT",
-    "games": 12.0
-   },
-   {
-    "cd_id": "CD_I1027971",
-    "rank": 439,
-    "rating": 129.7,
-    "name": "Toby McMullin",
-    "team": "GWS",
-    "games": 8.0
-   },
-   {
-    "cd_id": "CD_I1043261",
-    "rank": 449,
-    "rating": 129.6,
-    "name": "Sullivan Robey",
-    "team": "ESS",
-    "games": 15.0
-   },
-   {
     "cd_id": "CD_I1032081",
     "rank": 451,
     "rating": 128.5,
@@ -75456,12 +75424,12 @@
     "games": 18.0
    },
    {
-    "cd_id": "CD_I1009421",
-    "rank": 427,
-    "rating": 128.3,
-    "name": "Finn Maginness",
-    "team": "HAW",
-    "games": 6.0
+    "cd_id": "CD_I1004530",
+    "rank": 442,
+    "rating": 128.0,
+    "name": "Jacob Wehr",
+    "team": "PORT",
+    "games": 17.0
    },
    {
     "cd_id": "CD_I1032106",
@@ -75488,12 +75456,12 @@
     "games": 9.0
    },
    {
-    "cd_id": "CD_I1040300",
-    "rank": 457,
-    "rating": 124.9,
-    "name": "Josh Lai",
-    "team": "PORT",
-    "games": 19.0
+    "cd_id": "CD_I1043261",
+    "rank": 445,
+    "rating": 124.7,
+    "name": "Sullivan Robey",
+    "team": "ESS",
+    "games": 15.0
    },
    {
     "cd_id": "CD_I1013220",
@@ -75510,22 +75478,6 @@
     "name": "Bobby Hill",
     "team": "COLL",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1015883",
-    "rank": 462,
-    "rating": 123.8,
-    "name": "Tom Blamires",
-    "team": "NMFC",
-    "games": 17.0
-   },
-   {
-    "cd_id": "CD_I1034305",
-    "rank": 465,
-    "rating": 121.9,
-    "name": "Jacob Farrow",
-    "team": "ESS",
-    "games": 21.0
    },
    {
     "cd_id": "CD_I1036098",
@@ -75560,28 +75512,28 @@
     "games": 5.0
    },
    {
-    "cd_id": "CD_I993480",
-    "rank": 446,
-    "rating": 120.6,
-    "name": "Dougal Howard",
-    "team": "STK",
+    "cd_id": "CD_I1023625",
+    "rank": 456,
+    "rating": 119.7,
+    "name": "Riley Hardeman",
+    "team": "NMFC",
     "games": 7.0
    },
    {
-    "cd_id": "CD_I1029265",
-    "rank": 466,
-    "rating": 120.5,
-    "name": "Archer Day-Wicks",
-    "team": "ESS",
-    "games": 21.0
+    "cd_id": "CD_I1021122",
+    "rank": 458,
+    "rating": 116.8,
+    "name": "Harry Rowston",
+    "team": "GWS",
+    "games": 12.0
    },
    {
-    "cd_id": "CD_I1027168",
-    "rank": 473,
-    "rating": 114.0,
-    "name": "Dyson Sharp",
-    "team": "ESS",
-    "games": 15.0
+    "cd_id": "CD_I1009421",
+    "rank": 460,
+    "rating": 116.1,
+    "name": "Finn Maginness",
+    "team": "HAW",
+    "games": 6.0
    },
    {
     "cd_id": "CD_I998647",
@@ -75593,11 +75545,19 @@
    },
    {
     "cd_id": "CD_I1029084",
-    "rank": 474,
+    "rank": 461,
     "rating": 113.9,
     "name": "Archer May",
     "team": "ESS",
     "games": 10.0
+   },
+   {
+    "cd_id": "CD_I1015883",
+    "rank": 466,
+    "rating": 113.4,
+    "name": "Tom Blamires",
+    "team": "NMFC",
+    "games": 17.0
    },
    {
     "cd_id": "CD_I1036579",
@@ -75614,22 +75574,6 @@
     "name": "Luke Cleary",
     "team": "WB",
     "games": 2.0
-   },
-   {
-    "cd_id": "CD_I1032053",
-    "rank": 478,
-    "rating": 112.3,
-    "name": "Jack Whitlock",
-    "team": "PORT",
-    "games": 23.0
-   },
-   {
-    "cd_id": "CD_I992374",
-    "rank": 458,
-    "rating": 112.2,
-    "name": "Dan Butler",
-    "team": "STK",
-    "games": 10.0
    },
    {
     "cd_id": "CD_I1023744",
@@ -75649,19 +75593,11 @@
    },
    {
     "cd_id": "CD_I1017078",
-    "rank": 481,
+    "rank": 470,
     "rating": 110.4,
     "name": "Josh Sinn",
     "team": "PORT",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1004095",
-    "rank": 482,
-    "rating": 109.9,
-    "name": "Jack Lukosius",
-    "team": "PORT",
-    "games": 8.0
    },
    {
     "cd_id": "CD_I1006533",
@@ -75672,20 +75608,20 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1001026",
+    "rank": 471,
+    "rating": 109.3,
+    "name": "Jordan Ridley",
+    "team": "ESS",
+    "games": 7.0
+   },
+   {
     "cd_id": "CD_I1027887",
-    "rank": 483,
+    "rank": 472,
     "rating": 109.3,
     "name": "Ewan Mackinlay",
     "team": "PORT",
     "games": 14.0
-   },
-   {
-    "cd_id": "CD_I1001026",
-    "rank": 485,
-    "rating": 108.9,
-    "name": "Jordan Ridley",
-    "team": "ESS",
-    "games": 7.0
    },
    {
     "cd_id": "CD_I296291",
@@ -75720,20 +75656,20 @@
     "games": 20.0
    },
    {
-    "cd_id": "CD_I1004034",
-    "rank": 489,
-    "rating": 106.9,
-    "name": "Brandon Zerk-Thatcher",
-    "team": "PORT",
-    "games": 4.0
-   },
-   {
     "cd_id": "CD_I1004995",
     "rank": 490,
     "rating": 106.6,
     "name": "Jordon Butts",
     "team": "ADEL",
     "games": 9.0
+   },
+   {
+    "cd_id": "CD_I1013233",
+    "rank": 477,
+    "rating": 106.4,
+    "name": "Jack Carroll",
+    "team": "STK",
+    "games": 12.0
    },
    {
     "cd_id": "CD_I1028521",
@@ -75752,12 +75688,36 @@
     "games": 14.0
    },
    {
+    "cd_id": "CD_I1028563",
+    "rank": 478,
+    "rating": 105.0,
+    "name": "Christian Moraes",
+    "team": "PORT",
+    "games": 12.0
+   },
+   {
     "cd_id": "CD_I1024188",
     "rank": 488,
     "rating": 104.2,
     "name": "Clay Hall",
     "team": "WCE",
     "games": 0.0
+   },
+   {
+    "cd_id": "CD_I1027971",
+    "rank": 479,
+    "rating": 104.1,
+    "name": "Toby McMullin",
+    "team": "GWS",
+    "games": 8.0
+   },
+   {
+    "cd_id": "CD_I1023494",
+    "rank": 485,
+    "rating": 104.0,
+    "name": "Zane Duursma",
+    "team": "NMFC",
+    "games": 15.0
    },
    {
     "cd_id": "CD_I1020802",
@@ -75768,16 +75728,8 @@
     "games": 7.0
    },
    {
-    "cd_id": "CD_I1023494",
-    "rank": 495,
-    "rating": 103.5,
-    "name": "Zane Duursma",
-    "team": "NMFC",
-    "games": 15.0
-   },
-   {
     "cd_id": "CD_I1023785",
-    "rank": 499,
+    "rank": 484,
     "rating": 102.5,
     "name": "Elijah Tsatas",
     "team": "ESS",
@@ -75790,6 +75742,14 @@
     "name": "Tyrell Dewar",
     "team": "WCE",
     "games": 0.0
+   },
+   {
+    "cd_id": "CD_I1032100",
+    "rank": 493,
+    "rating": 101.8,
+    "name": "Calsher Dear",
+    "team": "HAW",
+    "games": 5.0
    },
    {
     "cd_id": "CD_I1013611",
@@ -75824,20 +75784,28 @@
     "games": 15.0
    },
    {
-    "cd_id": "CD_I1027284",
-    "rank": 509,
-    "rating": 97.8,
-    "name": "Angus Clarke",
+    "cd_id": "CD_I1029265",
+    "rank": 490,
+    "rating": 97.7,
+    "name": "Archer Day-Wicks",
     "team": "ESS",
-    "games": 6.0
+    "games": 21.0
    },
    {
     "cd_id": "CD_I1027921",
-    "rank": 485,
-    "rating": 96.9,
+    "rank": 491,
+    "rating": 97.5,
     "name": "Max Gruzewski",
     "team": "GWS",
     "games": 15.0
+   },
+   {
+    "cd_id": "CD_I1032053",
+    "rank": 488,
+    "rating": 97.4,
+    "name": "Jack Whitlock",
+    "team": "PORT",
+    "games": 23.0
    },
    {
     "cd_id": "CD_I1015515",
@@ -75864,20 +75832,20 @@
     "games": 17.0
    },
    {
+    "cd_id": "CD_I1015862",
+    "rank": 497,
+    "rating": 94.9,
+    "name": "Conor Stone",
+    "team": "GWS",
+    "games": 10.0
+   },
+   {
     "cd_id": "CD_I1023273",
     "rank": 512,
     "rating": 94.9,
     "name": "Hugo Hall-Kahan",
     "team": "ADEL",
     "games": 13.0
-   },
-   {
-    "cd_id": "CD_I1013233",
-    "rank": 477,
-    "rating": 94.1,
-    "name": "Jack Carroll",
-    "team": "STK",
-    "games": 12.0
    },
    {
     "cd_id": "CD_I997846",
@@ -75896,8 +75864,32 @@
     "games": 3.0
    },
    {
+    "cd_id": "CD_I1017128",
+    "rank": 497,
+    "rating": 92.1,
+    "name": "Dante Visentini",
+    "team": "PORT",
+    "games": 15.0
+   },
+   {
+    "cd_id": "CD_I1034305",
+    "rank": 506,
+    "rating": 91.5,
+    "name": "Jacob Farrow",
+    "team": "ESS",
+    "games": 21.0
+   },
+   {
+    "cd_id": "CD_I992374",
+    "rank": 500,
+    "rating": 90.9,
+    "name": "Dan Butler",
+    "team": "STK",
+    "games": 10.0
+   },
+   {
     "cd_id": "CD_I1029148",
-    "rank": 482,
+    "rank": 501,
     "rating": 90.4,
     "name": "Hugh Boxshall",
     "team": "STK",
@@ -75905,7 +75897,7 @@
    },
    {
     "cd_id": "CD_I1015919",
-    "rank": 515,
+    "rank": 510,
     "rating": 90.1,
     "name": "Saad El-Hawli",
     "team": "ESS",
@@ -75918,14 +75910,6 @@
     "name": "Harry Dean",
     "team": "CARL",
     "games": 22.0
-   },
-   {
-    "cd_id": "CD_I1021122",
-    "rank": 501,
-    "rating": 87.8,
-    "name": "Harry Rowston",
-    "team": "GWS",
-    "games": 12.0
    },
    {
     "cd_id": "CD_I1022677",
@@ -75944,12 +75928,12 @@
     "games": 10.0
    },
    {
-    "cd_id": "CD_I1004998",
-    "rank": 521,
-    "rating": 87.2,
-    "name": "Todd Marshall",
-    "team": "PORT",
-    "games": 15.0
+    "cd_id": "CD_I993480",
+    "rank": 508,
+    "rating": 87.4,
+    "name": "Dougal Howard",
+    "team": "STK",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I1023537",
@@ -75960,12 +75944,44 @@
     "games": 9.0
    },
    {
-    "cd_id": "CD_I1028519",
-    "rank": 525,
-    "rating": 85.8,
-    "name": "Zak Johnson",
+    "cd_id": "CD_I1040300",
+    "rank": 509,
+    "rating": 86.8,
+    "name": "Josh Lai",
+    "team": "PORT",
+    "games": 19.0
+   },
+   {
+    "cd_id": "CD_I1006058",
+    "rank": 521,
+    "rating": 86.1,
+    "name": "Bailey Scott",
+    "team": "NMFC",
+    "games": 3.0
+   },
+   {
+    "cd_id": "CD_I1011755",
+    "rank": 515,
+    "rating": 86.0,
+    "name": "Harrison Jones",
     "team": "ESS",
     "games": 7.0
+   },
+   {
+    "cd_id": "CD_I1030433",
+    "rank": 511,
+    "rating": 85.4,
+    "name": "Alix Tauru",
+    "team": "STK",
+    "games": 9.0
+   },
+   {
+    "cd_id": "CD_I1029261",
+    "rank": 525,
+    "rating": 83.8,
+    "name": "Bailey Macdonald",
+    "team": "HAW",
+    "games": 14.0
    },
    {
     "cd_id": "CD_I1012826",
@@ -75976,28 +75992,20 @@
     "games": 17.0
    },
    {
-    "cd_id": "CD_I1000887",
-    "rank": 478,
-    "rating": 82.8,
-    "name": "Mitch Lewis",
-    "team": "HAW",
-    "games": 24.0
-   },
-   {
-    "cd_id": "CD_I1002256",
-    "rank": 494,
-    "rating": 82.8,
-    "name": "Paddy Dow",
-    "team": "STK",
-    "games": 0.0
-   },
-   {
     "cd_id": "CD_I1020881",
     "rank": 523,
     "rating": 81.8,
     "name": "Oliver Wiltshire",
     "team": "GEEL",
     "games": 16.0
+   },
+   {
+    "cd_id": "CD_I1023144",
+    "rank": 527,
+    "rating": 81.6,
+    "name": "Robert Hansen Jr",
+    "team": "NMFC",
+    "games": 0.0
    },
    {
     "cd_id": "CD_I1011803",
@@ -76016,19 +76024,19 @@
     "games": 7.0
    },
    {
+    "cd_id": "CD_I1027284",
+    "rank": 522,
+    "rating": 80.7,
+    "name": "Angus Clarke",
+    "team": "ESS",
+    "games": 6.0
+   },
+   {
     "cd_id": "CD_I1036103",
     "rank": 530,
     "rating": 79.9,
     "name": "Campbell Gray",
     "team": "RICH",
-    "games": 10.0
-   },
-   {
-    "cd_id": "CD_I1015862",
-    "rank": 516,
-    "rating": 76.8,
-    "name": "Conor Stone",
-    "team": "GWS",
     "games": 10.0
    },
    {
@@ -76040,12 +76048,12 @@
     "games": 16.0
    },
    {
-    "cd_id": "CD_I1030433",
-    "rank": 504,
-    "rating": 74.2,
-    "name": "Alix Tauru",
-    "team": "STK",
-    "games": 9.0
+    "cd_id": "CD_I1028519",
+    "rank": 530,
+    "rating": 75.1,
+    "name": "Zak Johnson",
+    "team": "ESS",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I1017087",
@@ -76064,9 +76072,17 @@
     "games": 16.0
    },
    {
+    "cd_id": "CD_I1015827",
+    "rank": 537,
+    "rating": 71.0,
+    "name": "Nik Cox",
+    "team": "ESS",
+    "games": 8.0
+   },
+   {
     "cd_id": "CD_I996232",
-    "rank": 540,
-    "rating": 70.8,
+    "rank": 536,
+    "rating": 71.0,
     "name": "Matt Guelfi",
     "team": "ESS",
     "games": 3.0
@@ -76096,14 +76112,6 @@
     "games": 8.0
    },
    {
-    "cd_id": "CD_I1030308",
-    "rank": 544,
-    "rating": 69.3,
-    "name": "Hussien El Achkar",
-    "team": "ESS",
-    "games": 9.0
-   },
-   {
     "cd_id": "CD_I1024057",
     "rank": 492,
     "rating": 68.6,
@@ -76120,14 +76128,6 @@
     "games": 7.0
    },
    {
-    "cd_id": "CD_I1006058",
-    "rank": 547,
-    "rating": 67.7,
-    "name": "Bailey Scott",
-    "team": "NMFC",
-    "games": 3.0
-   },
-   {
     "cd_id": "CD_I1008882",
     "rank": 544,
     "rating": 67.1,
@@ -76136,12 +76136,20 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I1011755",
-    "rank": 549,
-    "rating": 65.8,
-    "name": "Harrison Jones",
+    "cd_id": "CD_I1027168",
+    "rank": 541,
+    "rating": 67.1,
+    "name": "Dyson Sharp",
     "team": "ESS",
-    "games": 7.0
+    "games": 15.0
+   },
+   {
+    "cd_id": "CD_I1023743",
+    "rank": 544,
+    "rating": 66.7,
+    "name": "Nicholas Madden",
+    "team": "GWS",
+    "games": 9.0
    },
    {
     "cd_id": "CD_I1020097",
@@ -76150,6 +76158,22 @@
     "name": "Ashton Moir",
     "team": "CARL",
     "games": 2.0
+   },
+   {
+    "cd_id": "CD_I1005988",
+    "rank": 543,
+    "rating": 64.4,
+    "name": "Liam Henry",
+    "team": "STK",
+    "games": 8.0
+   },
+   {
+    "cd_id": "CD_I1012881",
+    "rank": 545,
+    "rating": 64.2,
+    "name": "Ollie Lord",
+    "team": "PORT",
+    "games": 1.0
    },
    {
     "cd_id": "CD_I1015798",
@@ -76174,14 +76198,6 @@
     "name": "Cooper Hynes",
     "team": "WB",
     "games": 23.0
-   },
-   {
-    "cd_id": "CD_I1023144",
-    "rank": 551,
-    "rating": 63.8,
-    "name": "Robert Hansen Jr",
-    "team": "NMFC",
-    "games": 0.0
    },
    {
     "cd_id": "CD_I1005986",
@@ -76240,12 +76256,20 @@
     "games": 13.0
    },
    {
-    "cd_id": "CD_I1036584",
-    "rank": 559,
+    "cd_id": "CD_I1035198",
+    "rank": 551,
     "rating": 61.8,
-    "name": "Max Kondogiannis",
-    "team": "ESS",
-    "games": 12.0
+    "name": "Liam O'Connell",
+    "team": "STK",
+    "games": 13.0
+   },
+   {
+    "cd_id": "CD_I1015323",
+    "rank": 552,
+    "rating": 61.4,
+    "name": "Isaac Keeler",
+    "team": "STK",
+    "games": 2.0
    },
    {
     "cd_id": "CD_I997142",
@@ -76264,27 +76288,11 @@
     "games": 3.0
    },
    {
-    "cd_id": "CD_I1012881",
-    "rank": 561,
-    "rating": 61.3,
-    "name": "Ollie Lord",
-    "team": "PORT",
-    "games": 1.0
-   },
-   {
     "cd_id": "CD_I1017057",
     "rank": 549,
     "rating": 61.0,
     "name": "Campbell Chesser",
     "team": "CARL",
-    "games": 3.0
-   },
-   {
-    "cd_id": "CD_I1029262",
-    "rank": 562,
-    "rating": 60.8,
-    "name": "Will Lorenz",
-    "team": "PORT",
     "games": 3.0
    },
    {
@@ -76304,35 +76312,11 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1023743",
-    "rank": 554,
-    "rating": 58.9,
-    "name": "Nicholas Madden",
-    "team": "GWS",
-    "games": 9.0
-   },
-   {
-    "cd_id": "CD_I1015323",
-    "rank": 531,
-    "rating": 57.8,
-    "name": "Isaac Keeler",
-    "team": "STK",
-    "games": 2.0
-   },
-   {
-    "cd_id": "CD_I1028551",
-    "rank": 571,
-    "rating": 57.5,
-    "name": "Wil Dawson",
-    "team": "NMFC",
-    "games": 10.0
-   },
-   {
-    "cd_id": "CD_I1015827",
-    "rank": 572,
-    "rating": 57.1,
-    "name": "Nik Cox",
-    "team": "ESS",
+    "cd_id": "CD_I1010708",
+    "rank": 561,
+    "rating": 60.1,
+    "name": "Sam Butler",
+    "team": "HAW",
     "games": 8.0
    },
    {
@@ -76350,6 +76334,14 @@
     "name": "Jasper Alger",
     "team": "RICH",
     "games": 8.0
+   },
+   {
+    "cd_id": "CD_I1027872",
+    "rank": 561,
+    "rating": 55.9,
+    "name": "Angus Hastie",
+    "team": "STK",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I1023534",
@@ -76384,6 +76376,30 @@
     "games": 14.0
    },
    {
+    "cd_id": "CD_I1028538",
+    "rank": 564,
+    "rating": 54.2,
+    "name": "Tobie Travaglia",
+    "team": "STK",
+    "games": 7.0
+   },
+   {
+    "cd_id": "CD_I1004998",
+    "rank": 565,
+    "rating": 54.1,
+    "name": "Todd Marshall",
+    "team": "PORT",
+    "games": 15.0
+   },
+   {
+    "cd_id": "CD_I999827",
+    "rank": 571,
+    "rating": 53.7,
+    "name": "Zac Fisher",
+    "team": "NMFC",
+    "games": 1.0
+   },
+   {
     "cd_id": "CD_I1020877",
     "rank": 561,
     "rating": 53.6,
@@ -76392,28 +76408,12 @@
     "games": 3.0
    },
    {
-    "cd_id": "CD_I1020930",
-    "rank": 580,
-    "rating": 53.4,
-    "name": "Zac Banch",
-    "team": "NMFC",
-    "games": 8.0
-   },
-   {
     "cd_id": "CD_I1035199",
     "rank": 582,
     "rating": 52.8,
     "name": "Oliver Hayes-Brown",
     "team": "RICH",
     "games": 7.0
-   },
-   {
-    "cd_id": "CD_I1017959",
-    "rank": 538,
-    "rating": 52.7,
-    "name": "Lance Collard",
-    "team": "STK",
-    "games": 0.0
    },
    {
     "cd_id": "CD_I1020621",
@@ -76440,6 +76440,14 @@
     "games": 2.0
    },
    {
+    "cd_id": "CD_I1017959",
+    "rank": 573,
+    "rating": 50.4,
+    "name": "Lance Collard",
+    "team": "STK",
+    "games": 0.0
+   },
+   {
     "cd_id": "CD_I1020586",
     "rank": 552,
     "rating": 50.0,
@@ -76457,7 +76465,7 @@
    },
    {
     "cd_id": "CD_I1018323",
-    "rank": 588,
+    "rank": 577,
     "rating": 49.4,
     "name": "Thomas Edwards",
     "team": "ESS",
@@ -76496,14 +76504,6 @@
     "games": 10.0
    },
    {
-    "cd_id": "CD_I1028538",
-    "rank": 551,
-    "rating": 46.7,
-    "name": "Tobie Travaglia",
-    "team": "STK",
-    "games": 7.0
-   },
-   {
     "cd_id": "CD_I1029136",
     "rank": 591,
     "rating": 46.7,
@@ -76520,12 +76520,20 @@
     "games": 21.0
    },
    {
-    "cd_id": "CD_I1012002",
-    "rank": 593,
-    "rating": 46.5,
-    "name": "Jack Watkins",
+    "cd_id": "CD_I1029262",
+    "rank": 582,
+    "rating": 45.9,
+    "name": "Will Lorenz",
     "team": "PORT",
-    "games": 11.0
+    "games": 3.0
+   },
+   {
+    "cd_id": "CD_I1028551",
+    "rank": 590,
+    "rating": 44.8,
+    "name": "Wil Dawson",
+    "team": "NMFC",
+    "games": 10.0
    },
    {
     "cd_id": "CD_I1022383",
@@ -76561,35 +76569,27 @@
    },
    {
     "cd_id": "CD_I1018987",
-    "rank": 599,
+    "rank": 587,
     "rating": 42.6,
     "name": "Jayden Nguyen",
     "team": "ESS",
     "games": 5.0
    },
    {
-    "cd_id": "CD_I1006143",
-    "rank": 560,
-    "rating": 41.8,
-    "name": "Max King",
-    "team": "STK",
-    "games": 1.0
+    "cd_id": "CD_I1011771",
+    "rank": 596,
+    "rating": 42.5,
+    "name": "Flynn Perez",
+    "team": "HAW",
+    "games": 7.0
    },
    {
     "cd_id": "CD_I1012842",
-    "rank": 601,
+    "rank": 592,
     "rating": 41.3,
     "name": "Liam McMahon",
     "team": "ESS",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1010708",
-    "rank": 535,
-    "rating": 41.1,
-    "name": "Sam Butler",
-    "team": "HAW",
-    "games": 8.0
    },
    {
     "cd_id": "CD_I1018996",
@@ -76600,20 +76600,20 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1028643",
+    "rank": 601,
+    "rating": 40.8,
+    "name": "Noah Mraz",
+    "team": "HAW",
+    "games": 4.0
+   },
+   {
     "cd_id": "CD_I1009385",
     "rank": 605,
     "rating": 40.6,
     "name": "Deven Robertson",
     "team": "WCE",
     "games": 4.0
-   },
-   {
-    "cd_id": "CD_I999827",
-    "rank": 605,
-    "rating": 40.6,
-    "name": "Zac Fisher",
-    "team": "NMFC",
-    "games": 1.0
    },
    {
     "cd_id": "CD_I1027969",
@@ -76632,14 +76632,6 @@
     "games": 10.0
    },
    {
-    "cd_id": "CD_I1001024",
-    "rank": 539,
-    "rating": 39.5,
-    "name": "Ned Reeves",
-    "team": "HAW",
-    "games": 15.0
-   },
-   {
     "cd_id": "CD_I1002795",
     "rank": 593,
     "rating": 39.5,
@@ -76656,11 +76648,11 @@
     "games": 4.0
    },
    {
-    "cd_id": "CD_I1029603",
-    "rank": 606,
-    "rating": 39.1,
-    "name": "Mitch Zadow",
-    "team": "PORT",
+    "cd_id": "CD_I1030308",
+    "rank": 600,
+    "rating": 37.4,
+    "name": "Hussien El Achkar",
+    "team": "ESS",
     "games": 9.0
    },
    {
@@ -76672,12 +76664,12 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I1023680",
-    "rank": 544,
-    "rating": 36.7,
-    "name": "Henry Hustwaite",
-    "team": "HAW",
-    "games": 1.0
+    "cd_id": "CD_I1012002",
+    "rank": 603,
+    "rating": 36.9,
+    "name": "Jack Watkins",
+    "team": "PORT",
+    "games": 11.0
    },
    {
     "cd_id": "CD_I1015329",
@@ -76704,20 +76696,28 @@
     "games": 4.0
    },
    {
+    "cd_id": "CD_I1024047",
+    "rank": 605,
+    "rating": 36.2,
+    "name": "Campbell Lake",
+    "team": "STK",
+    "games": 10.0
+   },
+   {
+    "cd_id": "CD_I1036584",
+    "rank": 605,
+    "rating": 35.4,
+    "name": "Max Kondogiannis",
+    "team": "ESS",
+    "games": 12.0
+   },
+   {
     "cd_id": "CD_I1029307",
     "rank": 609,
     "rating": 35.0,
     "name": "Jai Murray",
     "team": "GCFC",
     "games": 9.0
-   },
-   {
-    "cd_id": "CD_I1035198",
-    "rank": 582,
-    "rating": 34.9,
-    "name": "Liam O'Connell",
-    "team": "STK",
-    "games": 13.0
    },
    {
     "cd_id": "CD_I1003520",
@@ -76745,19 +76745,11 @@
    },
    {
     "cd_id": "CD_I1008649",
-    "rank": 618,
+    "rank": 611,
     "rating": 34.6,
     "name": "Mani Liddy",
     "team": "PORT",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1033049",
-    "rank": 620,
-    "rating": 34.4,
-    "name": "Xavier Bamert",
-    "team": "PORT",
-    "games": 10.0
    },
    {
     "cd_id": "CD_I1036104",
@@ -76776,14 +76768,6 @@
     "games": 11.0
    },
    {
-    "cd_id": "CD_I1027872",
-    "rank": 588,
-    "rating": 33.7,
-    "name": "Angus Hastie",
-    "team": "STK",
-    "games": 7.0
-   },
-   {
     "cd_id": "CD_I1013996",
     "rank": 594,
     "rating": 32.6,
@@ -76800,20 +76784,20 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1027311",
-    "rank": 624,
-    "rating": 32.0,
-    "name": "Harrison Ramm",
-    "team": "PORT",
-    "games": 6.0
-   },
-   {
     "cd_id": "CD_I1036426",
     "rank": 611,
     "rating": 32.0,
     "name": "Talor Byrne",
     "team": "CARL",
     "games": 20.0
+   },
+   {
+    "cd_id": "CD_I1027965",
+    "rank": 616,
+    "rating": 31.6,
+    "name": "Max Ramsden",
+    "team": "HAW",
+    "games": 2.0
    },
    {
     "cd_id": "CD_I1027687",
@@ -76824,12 +76808,12 @@
     "games": 7.0
    },
    {
-    "cd_id": "CD_I1027966",
-    "rank": 626,
-    "rating": 31.4,
-    "name": "Vigo Visentini",
-    "team": "ESS",
-    "games": 3.0
+    "cd_id": "CD_I1023680",
+    "rank": 617,
+    "rating": 31.2,
+    "name": "Henry Hustwaite",
+    "team": "HAW",
+    "games": 1.0
    },
    {
     "cd_id": "CD_I1022999",
@@ -76838,14 +76822,6 @@
     "name": "Kaleb Smith",
     "team": "RICH",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1032777",
-    "rank": 629,
-    "rating": 31.0,
-    "name": "Jaxon Artemis",
-    "team": "ESS",
-    "games": 6.0
    },
    {
     "cd_id": "CD_I1027382",
@@ -76872,6 +76848,14 @@
     "games": 5.0
    },
    {
+    "cd_id": "CD_I1002256",
+    "rank": 620,
+    "rating": 28.8,
+    "name": "Paddy Dow",
+    "team": "STK",
+    "games": 0.0
+   },
+   {
     "cd_id": "CD_I1006136",
     "rank": 631,
     "rating": 28.6,
@@ -76880,20 +76864,12 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1027965",
-    "rank": 562,
-    "rating": 28.6,
-    "name": "Max Ramsden",
-    "team": "HAW",
-    "games": 2.0
-   },
-   {
-    "cd_id": "CD_I1017118",
-    "rank": 633,
-    "rating": 28.1,
-    "name": "Josh Goater",
-    "team": "NMFC",
-    "games": 6.0
+    "cd_id": "CD_I1028539",
+    "rank": 625,
+    "rating": 28.4,
+    "name": "Jack Ough",
+    "team": "GWS",
+    "games": 5.0
    },
    {
     "cd_id": "CD_I1012386",
@@ -76913,7 +76889,7 @@
    },
    {
     "cd_id": "CD_I1022371",
-    "rank": 639,
+    "rank": 622,
     "rating": 26.7,
     "name": "Tom Cochrane",
     "team": "PORT",
@@ -76928,22 +76904,6 @@
     "games": 3.0
    },
    {
-    "cd_id": "CD_I1032329",
-    "rank": 641,
-    "rating": 25.5,
-    "name": "Balyn O'Brien",
-    "team": "PORT",
-    "games": 6.0
-   },
-   {
-    "cd_id": "CD_I1019944",
-    "rank": 642,
-    "rating": 25.3,
-    "name": "Alex Van Wyk",
-    "team": "PORT",
-    "games": 3.0
-   },
-   {
     "cd_id": "CD_I1023489",
     "rank": 624,
     "rating": 25.2,
@@ -76952,20 +76912,12 @@
     "games": 3.0
    },
    {
-    "cd_id": "CD_I1032023",
-    "rank": 644,
-    "rating": 25.2,
-    "name": "Rhys Unwin",
-    "team": "ESS",
-    "games": 4.0
-   },
-   {
-    "cd_id": "CD_I1029261",
-    "rank": 566,
-    "rating": 24.8,
-    "name": "Bailey Macdonald",
-    "team": "HAW",
-    "games": 14.0
+    "cd_id": "CD_I1020930",
+    "rank": 631,
+    "rating": 24.7,
+    "name": "Zac Banch",
+    "team": "NMFC",
+    "games": 8.0
    },
    {
     "cd_id": "CD_I1022607",
@@ -76974,6 +76926,14 @@
     "name": "Sid Draper",
     "team": "ADEL",
     "games": 0.0
+   },
+   {
+    "cd_id": "CD_I1017118",
+    "rank": 634,
+    "rating": 24.4,
+    "name": "Josh Goater",
+    "team": "NMFC",
+    "games": 6.0
    },
    {
     "cd_id": "CD_I1033568",
@@ -76985,7 +76945,7 @@
    },
    {
     "cd_id": "CD_I1032619",
-    "rank": 628,
+    "rank": 635,
     "rating": 23.0,
     "name": "Cody Angove",
     "team": "GWS",
@@ -76998,14 +76958,6 @@
     "name": "Ben Jepson",
     "team": "GCFC",
     "games": 5.0
-   },
-   {
-    "cd_id": "CD_I998129",
-    "rank": 647,
-    "rating": 22.6,
-    "name": "Will Brodie",
-    "team": "PORT",
-    "games": 2.0
    },
    {
     "cd_id": "CD_I1033059",
@@ -77022,6 +76974,14 @@
     "name": "Christopher Scerri",
     "team": "FRE",
     "games": 9.0
+   },
+   {
+    "cd_id": "CD_I1033042",
+    "rank": 643,
+    "rating": 20.8,
+    "name": "Jack Dalton",
+    "team": "HAW",
+    "games": 5.0
    },
    {
     "cd_id": "CD_I1027101",
@@ -77056,20 +77016,20 @@
     "games": 8.0
    },
    {
+    "cd_id": "CD_I1036769",
+    "rank": 641,
+    "rating": 19.4,
+    "name": "Charlie Banfield",
+    "team": "STK",
+    "games": 3.0
+   },
+   {
     "cd_id": "CD_I1022486",
     "rank": 651,
     "rating": 18.4,
     "name": "Jacob Newton",
     "team": "WCE",
     "games": 3.0
-   },
-   {
-    "cd_id": "CD_I1027870",
-    "rank": 655,
-    "rating": 18.4,
-    "name": "Tom Anastasopoulos",
-    "team": "PORT",
-    "games": 5.0
    },
    {
     "cd_id": "CD_I1006059",
@@ -77080,20 +77040,28 @@
     "games": 13.0
    },
    {
-    "cd_id": "CD_I1029030",
-    "rank": 635,
-    "rating": 17.3,
-    "name": "Josaia Delana",
-    "team": "GWS",
-    "games": 9.0
-   },
-   {
     "cd_id": "CD_I1024173",
     "rank": 653,
     "rating": 17.0,
     "name": "Aidan Johnson",
     "team": "MELB",
     "games": 1.0
+   },
+   {
+    "cd_id": "CD_I1033071",
+    "rank": 654,
+    "rating": 16.8,
+    "name": "Oliver Greeves",
+    "team": "HAW",
+    "games": 4.0
+   },
+   {
+    "cd_id": "CD_I1020968",
+    "rank": 655,
+    "rating": 16.6,
+    "name": "Jackson Archer",
+    "team": "NMFC",
+    "games": 0.0
    },
    {
     "cd_id": "CD_I1017043",
@@ -77105,7 +77073,7 @@
    },
    {
     "cd_id": "CD_I1000061",
-    "rank": 661,
+    "rank": 656,
     "rating": 16.1,
     "name": "Callum Coleman-Jones",
     "team": "NMFC",
@@ -77120,12 +77088,36 @@
     "games": 3.0
    },
    {
+    "cd_id": "CD_I1028562",
+    "rank": 650,
+    "rating": 15.2,
+    "name": "Harrison Oliver",
+    "team": "GWS",
+    "games": 5.0
+   },
+   {
     "cd_id": "CD_I1033060",
-    "rank": 665,
+    "rank": 661,
     "rating": 14.7,
     "name": "Lachy Dovaston",
     "team": "NMFC",
     "games": 6.0
+   },
+   {
+    "cd_id": "CD_I1029030",
+    "rank": 655,
+    "rating": 14.2,
+    "name": "Josaia Delana",
+    "team": "GWS",
+    "games": 9.0
+   },
+   {
+    "cd_id": "CD_I1022473",
+    "rank": 662,
+    "rating": 14.1,
+    "name": "Bodie Ryan",
+    "team": "HAW",
+    "games": 5.0
    },
    {
     "cd_id": "CD_I1027367",
@@ -77160,14 +77152,6 @@
     "games": 1.0
    },
    {
-    "cd_id": "CD_I1020968",
-    "rank": 676,
-    "rating": 12.6,
-    "name": "Jackson Archer",
-    "team": "NMFC",
-    "games": 0.0
-   },
-   {
     "cd_id": "CD_I1028671",
     "rank": 678,
     "rating": 12.5,
@@ -77192,6 +77176,22 @@
     "games": 2.0
    },
    {
+    "cd_id": "CD_I1027966",
+    "rank": 666,
+    "rating": 11.5,
+    "name": "Vigo Visentini",
+    "team": "ESS",
+    "games": 3.0
+   },
+   {
+    "cd_id": "CD_I1039500",
+    "rank": 671,
+    "rating": 11.4,
+    "name": "Matt Hill",
+    "team": "HAW",
+    "games": 2.0
+   },
+   {
     "cd_id": "CD_I1033072",
     "rank": 673,
     "rating": 10.7,
@@ -77200,8 +77200,16 @@
     "games": 3.0
    },
    {
+    "cd_id": "CD_I1032408",
+    "rank": 674,
+    "rating": 10.6,
+    "name": "Cameron Nairn",
+    "team": "HAW",
+    "games": 4.0
+   },
+   {
     "cd_id": "CD_I1031506",
-    "rank": 684,
+    "rank": 675,
     "rating": 10.5,
     "name": "Taylor Goad",
     "team": "NMFC",
@@ -77214,6 +77222,14 @@
     "name": "Cooper Simpson",
     "team": "FRE",
     "games": 0.0
+   },
+   {
+    "cd_id": "CD_I1033049",
+    "rank": 671,
+    "rating": 9.7,
+    "name": "Xavier Bamert",
+    "team": "PORT",
+    "games": 10.0
    },
    {
     "cd_id": "CD_I997501",
@@ -77232,14 +77248,6 @@
     "games": 3.0
    },
    {
-    "cd_id": "CD_I1028562",
-    "rank": 661,
-    "rating": 8.4,
-    "name": "Harrison Oliver",
-    "team": "GWS",
-    "games": 5.0
-   },
-   {
     "cd_id": "CD_I1017059",
     "rank": 688,
     "rating": 8.0,
@@ -77256,8 +77264,16 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1022410",
+    "rank": 682,
+    "rating": 7.3,
+    "name": "William McCabe",
+    "team": "HAW",
+    "games": 4.0
+   },
+   {
     "cd_id": "CD_I1028547",
-    "rank": 690,
+    "rank": 683,
     "rating": 7.2,
     "name": "Matt Whitlock",
     "team": "NMFC",
@@ -77288,12 +77304,44 @@
     "games": 2.0
    },
    {
+    "cd_id": "CD_I1027870",
+    "rank": 682,
+    "rating": 5.9,
+    "name": "Tom Anastasopoulos",
+    "team": "PORT",
+    "games": 5.0
+   },
+   {
+    "cd_id": "CD_I1029603",
+    "rank": 681,
+    "rating": 5.9,
+    "name": "Mitch Zadow",
+    "team": "PORT",
+    "games": 9.0
+   },
+   {
+    "cd_id": "CD_I998129",
+    "rank": 680,
+    "rating": 5.9,
+    "name": "Will Brodie",
+    "team": "PORT",
+    "games": 2.0
+   },
+   {
     "cd_id": "CD_I1024337",
     "rank": 690,
     "rating": 5.8,
     "name": "Luker Kentfield",
     "team": "MELB",
     "games": 3.0
+   },
+   {
+    "cd_id": "CD_I1032023",
+    "rank": 683,
+    "rating": 5.8,
+    "name": "Rhys Unwin",
+    "team": "ESS",
+    "games": 4.0
    },
    {
     "cd_id": "CD_I1022927",
@@ -77321,7 +77369,7 @@
    },
    {
     "cd_id": "CD_I1023487",
-    "rank": 697,
+    "rank": 685,
     "rating": 5.0,
     "name": "Lewis Hayes",
     "team": "ESS",
@@ -77329,7 +77377,7 @@
    },
    {
     "cd_id": "CD_I998529",
-    "rank": 698,
+    "rank": 686,
     "rating": 4.9,
     "name": "Ivan Soldo",
     "team": "PORT",
@@ -77377,11 +77425,19 @@
    },
    {
     "cd_id": "CD_I1028485",
-    "rank": 682,
+    "rank": 693,
     "rating": 3.0,
     "name": "Oliver Hannaford",
     "team": "GWS",
     "games": 5.0
+   },
+   {
+    "cd_id": "CD_I1027311",
+    "rank": 694,
+    "rating": 2.7,
+    "name": "Harrison Ramm",
+    "team": "PORT",
+    "games": 6.0
    },
    {
     "cd_id": "CD_I1029589",
@@ -77398,6 +77454,14 @@
     "name": "Mitch Podhajski",
     "team": "COLL",
     "games": 2.0
+   },
+   {
+    "cd_id": "CD_I1032777",
+    "rank": 697,
+    "rating": 1.5,
+    "name": "Jaxon Artemis",
+    "team": "ESS",
+    "games": 6.0
    },
    {
     "cd_id": "CD_I1008805",
@@ -77432,20 +77496,20 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1006143",
+    "rank": null,
+    "rating": 0.0,
+    "name": "Max King",
+    "team": "STK",
+    "games": 1.0
+   },
+   {
     "cd_id": "CD_I1007053",
     "rank": null,
     "rating": 0.0,
     "name": "Billy Cootee",
     "team": "SYD",
     "games": 11.0
-   },
-   {
-    "cd_id": "CD_I1011771",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Flynn Perez",
-    "team": "HAW",
-    "games": 7.0
    },
    {
     "cd_id": "CD_I1011839",
@@ -77472,6 +77536,14 @@
     "games": 14.0
    },
    {
+    "cd_id": "CD_I1019944",
+    "rank": null,
+    "rating": 0.0,
+    "name": "Alex Van Wyk",
+    "team": "PORT",
+    "games": 3.0
+   },
+   {
     "cd_id": "CD_I1020057",
     "rank": null,
     "rating": 0.0,
@@ -77488,28 +77560,12 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1022410",
-    "rank": null,
-    "rating": 0.0,
-    "name": "William McCabe",
-    "team": "HAW",
-    "games": 4.0
-   },
-   {
     "cd_id": "CD_I1022447",
     "rank": null,
     "rating": 0.0,
     "name": "Tyler Welsh",
     "team": "ADEL",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1022473",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Bodie Ryan",
-    "team": "HAW",
-    "games": 5.0
    },
    {
     "cd_id": "CD_I1022601",
@@ -77534,14 +77590,6 @@
     "name": "Brayden George",
     "team": "NMFC",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1024047",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Campbell Lake",
-    "team": "STK",
-    "games": 10.0
    },
    {
     "cd_id": "CD_I1024187",
@@ -77720,14 +77768,6 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1028539",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Jack Ough",
-    "team": "GWS",
-    "games": 5.0
-   },
-   {
     "cd_id": "CD_I1028541",
     "rank": null,
     "rating": 0.0,
@@ -77760,14 +77800,6 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1028643",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Noah Mraz",
-    "team": "HAW",
-    "games": 4.0
-   },
-   {
     "cd_id": "CD_I1029000",
     "rank": null,
     "rating": 0.0,
@@ -77782,14 +77814,6 @@
     "name": "Max King",
     "team": "SYD",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1029046",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Riley Hamilton",
-    "team": "GWS",
-    "games": 8.0
    },
    {
     "cd_id": "CD_I1029065",
@@ -77872,14 +77896,6 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1031492",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Aidan Schubert",
-    "team": "HAW",
-    "games": 1.0
-   },
-   {
     "cd_id": "CD_I1031718",
     "rank": null,
     "rating": 0.0,
@@ -77944,20 +77960,20 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1032329",
+    "rank": null,
+    "rating": 0.0,
+    "name": "Balyn O'Brien",
+    "team": "PORT",
+    "games": 6.0
+   },
+   {
     "cd_id": "CD_I1032354",
     "rank": null,
     "rating": 0.0,
     "name": "Jevan Phillipou",
     "team": "SYD",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1032408",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Cameron Nairn",
-    "team": "HAW",
-    "games": 4.0
    },
    {
     "cd_id": "CD_I1032862",
@@ -77984,14 +78000,6 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1033042",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Jack Dalton",
-    "team": "HAW",
-    "games": 5.0
-   },
-   {
     "cd_id": "CD_I1033048",
     "rank": null,
     "rating": 0.0,
@@ -78014,14 +78022,6 @@
     "name": "Finnegan Davis",
     "team": "GWS",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1033071",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Oliver Greeves",
-    "team": "HAW",
-    "games": 4.0
    },
    {
     "cd_id": "CD_I1033087",
@@ -78144,14 +78144,6 @@
     "games": 0.0
    },
    {
-    "cd_id": "CD_I1036769",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Charlie Banfield",
-    "team": "STK",
-    "games": 3.0
-   },
-   {
     "cd_id": "CD_I1036780",
     "rank": null,
     "rating": 0.0,
@@ -78222,14 +78214,6 @@
     "name": "Jaime Uhr-Henry",
     "team": "HAW",
     "games": 0.0
-   },
-   {
-    "cd_id": "CD_I1039500",
-    "rank": null,
-    "rating": 0.0,
-    "name": "Matt Hill",
-    "team": "HAW",
-    "games": 2.0
    },
    {
     "cd_id": "CD_I1039509",
@@ -78368,8 +78352,16 @@
     "games": 0.0
    },
    {
+    "cd_id": "CD_I1029046",
+    "rank": 703,
+    "rating": -0.8,
+    "name": "Riley Hamilton",
+    "team": "GWS",
+    "games": 8.0
+   },
+   {
     "cd_id": "CD_I1027011",
-    "rank": 673,
+    "rank": 700,
     "rating": -1.0,
     "name": "Alex Dodson",
     "team": "STK",
@@ -78382,6 +78374,14 @@
     "name": "Caleb Lewis",
     "team": "GCFC",
     "games": 2.0
+   },
+   {
+    "cd_id": "CD_I1031492",
+    "rank": 707,
+    "rating": -12.0,
+    "name": "Aidan Schubert",
+    "team": "HAW",
+    "games": 1.0
    }
   ]
  },
@@ -80160,8 +80160,8 @@
     },
     {
      "year": 2026,
-     "rank": 97,
-     "rating": 369.7,
+     "rank": 92,
+     "rating": 371.9,
      "team": "NMFC"
     }
    ]
@@ -80536,8 +80536,8 @@
     },
     {
      "year": 2026,
-     "rank": 116,
-     "rating": 362.3,
+     "rank": 76,
+     "rating": 385.9,
      "team": "HAW"
     }
    ]
@@ -81759,8 +81759,8 @@
     },
     {
      "year": 2026,
-     "rank": 158,
-     "rating": 333.3,
+     "rank": 111,
+     "rating": 353.8,
      "team": "GWS"
     }
    ]
@@ -81836,8 +81836,8 @@
     },
     {
      "year": 2026,
-     "rank": 213,
-     "rating": 301.2,
+     "rank": 219,
+     "rating": 296.9,
      "team": "PORT"
     }
    ]
@@ -83327,8 +83327,8 @@
     },
     {
      "year": 2026,
-     "rank": 83,
-     "rating": 382.9,
+     "rank": 89,
+     "rating": 371.7,
      "team": "STK"
     }
    ]
@@ -83939,8 +83939,8 @@
     },
     {
      "year": 2026,
-     "rank": 190,
-     "rating": 312.7,
+     "rank": 197,
+     "rating": 307.9,
      "team": "NMFC"
     }
    ]
@@ -85264,8 +85264,8 @@
     },
     {
      "year": 2026,
-     "rank": 180,
-     "rating": 317.8,
+     "rank": 127,
+     "rating": 346.9,
      "team": "STK"
     }
    ]
@@ -85734,8 +85734,8 @@
     },
     {
      "year": 2026,
-     "rank": 72,
-     "rating": 389.5,
+     "rank": 74,
+     "rating": 390.3,
      "team": "GWS"
     }
    ]
@@ -86049,8 +86049,8 @@
     },
     {
      "year": 2026,
-     "rank": 32,
-     "rating": 472.7,
+     "rank": 31,
+     "rating": 473.6,
      "team": "ESS"
     }
    ]
@@ -89274,8 +89274,8 @@
     },
     {
      "year": 2026,
-     "rank": 369,
-     "rating": 194.4,
+     "rank": 348,
+     "rating": 209.8,
      "team": "GWS"
     }
    ]
@@ -90424,8 +90424,8 @@
     },
     {
      "year": 2026,
-     "rank": 87,
-     "rating": 373.2,
+     "rank": 92,
+     "rating": 368.0,
      "team": "GWS"
     }
    ]
@@ -91506,8 +91506,8 @@
     },
     {
      "year": 2026,
-     "rank": 341,
-     "rating": 217.6,
+     "rank": 356,
+     "rating": 204.8,
      "team": "GWS"
     }
    ]
@@ -92265,8 +92265,8 @@
     },
     {
      "year": 2026,
-     "rank": 332,
-     "rating": 220.2,
+     "rank": 326,
+     "rating": 228.8,
      "team": "NMFC"
     }
    ]
@@ -94863,8 +94863,8 @@
     },
     {
      "year": 2026,
-     "rank": 167,
-     "rating": 328.5,
+     "rank": 84,
+     "rating": 378.4,
      "team": "HAW"
     }
    ]
@@ -94940,8 +94940,8 @@
     },
     {
      "year": 2026,
-     "rank": 157,
-     "rating": 334.2,
+     "rank": 227,
+     "rating": 294.1,
      "team": "GWS"
     }
    ]
@@ -96719,8 +96719,8 @@
     },
     {
      "year": 2026,
-     "rank": 395,
-     "rating": 169.6,
+     "rank": 390,
+     "rating": 177.7,
      "team": "NMFC"
     }
    ]
@@ -97765,8 +97765,8 @@
     },
     {
      "year": 2026,
-     "rank": 27,
-     "rating": 502.6,
+     "rank": 30,
+     "rating": 480.8,
      "team": "STK"
     }
    ]
@@ -101257,8 +101257,8 @@
     },
     {
      "year": 2026,
-     "rank": 147,
-     "rating": 335.9,
+     "rank": 158,
+     "rating": 330.5,
      "team": "NMFC"
     }
    ]
@@ -102203,8 +102203,8 @@
     },
     {
      "year": 2026,
-     "rank": 336,
-     "rating": 222.9,
+     "rank": 325,
+     "rating": 225.4,
      "team": "GWS"
     }
    ]
@@ -102332,8 +102332,8 @@
     },
     {
      "year": 2026,
-     "rank": 218,
-     "rating": 299.5,
+     "rank": 232,
+     "rating": 290.6,
      "team": "STK"
     }
    ]
@@ -102935,8 +102935,8 @@
     },
     {
      "year": 2026,
-     "rank": 103,
-     "rating": 371.3,
+     "rank": 155,
+     "rating": 333.5,
      "team": "HAW"
     }
    ]
@@ -104306,8 +104306,8 @@
     },
     {
      "year": 2026,
-     "rank": 333,
-     "rating": 219.6,
+     "rank": 299,
+     "rating": 242.0,
      "team": "ESS"
     }
    ]
@@ -104632,8 +104632,8 @@
     },
     {
      "year": 2026,
-     "rank": 120,
-     "rating": 358.8,
+     "rank": 100,
+     "rating": 360.6,
      "team": "HAW"
     }
    ]
@@ -105144,8 +105144,8 @@
     },
     {
      "year": 2026,
-     "rank": 137,
-     "rating": 350.4,
+     "rank": 189,
+     "rating": 316.2,
      "team": "HAW"
     }
    ]
@@ -106371,8 +106371,8 @@
     },
     {
      "year": 2026,
-     "rank": 175,
-     "rating": 322.3,
+     "rank": 216,
+     "rating": 298.2,
      "team": "ESS"
     }
    ]
@@ -107432,8 +107432,8 @@
     },
     {
      "year": 2026,
-     "rank": 159,
-     "rating": 329.6,
+     "rank": 149,
+     "rating": 336.6,
      "team": "PORT"
     }
    ]
@@ -109315,8 +109315,8 @@
     },
     {
      "year": 2026,
-     "rank": 263,
-     "rating": 267.9,
+     "rank": 268,
+     "rating": 273.0,
      "team": "PORT"
     }
    ]
@@ -109677,8 +109677,8 @@
     },
     {
      "year": 2026,
-     "rank": 458,
-     "rating": 112.2,
+     "rank": 500,
+     "rating": 90.9,
      "team": "STK"
     }
    ]
@@ -109917,8 +109917,8 @@
     },
     {
      "year": 2026,
-     "rank": 446,
-     "rating": 120.6,
+     "rank": 508,
+     "rating": 87.4,
      "team": "STK"
     }
    ]
@@ -110176,7 +110176,7 @@
     },
     {
      "year": 2026,
-     "rank": 698,
+     "rank": 686,
      "rating": 4.9,
      "team": "PORT"
     }
@@ -110487,8 +110487,8 @@
     },
     {
      "year": 2026,
-     "rank": 400,
-     "rating": 168.3,
+     "rank": 330,
+     "rating": 222.2,
      "team": "ESS"
     }
    ]
@@ -110758,8 +110758,8 @@
     },
     {
      "year": 2026,
-     "rank": 376,
-     "rating": 185.4,
+     "rank": 342,
+     "rating": 214.7,
      "team": "ESS"
     }
    ]
@@ -110971,8 +110971,8 @@
     },
     {
      "year": 2026,
-     "rank": 37,
-     "rating": 442.4,
+     "rank": 34,
+     "rating": 457.4,
      "team": "GWS"
     }
    ]
@@ -111931,8 +111931,8 @@
     },
     {
      "year": 2026,
-     "rank": 376,
-     "rating": 181.0,
+     "rank": 281,
+     "rating": 258.5,
      "team": "STK"
     }
    ]
@@ -112384,8 +112384,8 @@
     },
     {
      "year": 2026,
-     "rank": 155,
-     "rating": 334.3,
+     "rank": 112,
+     "rating": 353.2,
      "team": "GWS"
     }
    ]
@@ -112832,8 +112832,8 @@
     },
     {
      "year": 2026,
-     "rank": 135,
-     "rating": 339.5,
+     "rank": 99,
+     "rating": 363.2,
      "team": "ESS"
     }
    ]
@@ -112903,8 +112903,8 @@
     },
     {
      "year": 2026,
-     "rank": 351,
-     "rating": 208.4,
+     "rank": 336,
+     "rating": 218.4,
      "team": "ESS"
     }
    ]
@@ -113455,8 +113455,8 @@
     },
     {
      "year": 2026,
-     "rank": 138,
-     "rating": 349.3,
+     "rank": 112,
+     "rating": 353.7,
      "team": "HAW"
     }
    ]
@@ -113549,8 +113549,8 @@
     },
     {
      "year": 2026,
-     "rank": 196,
-     "rating": 306.9,
+     "rank": 150,
+     "rating": 334.9,
      "team": "HAW"
     }
    ]
@@ -113762,8 +113762,8 @@
     },
     {
      "year": 2026,
-     "rank": 429,
-     "rating": 141.3,
+     "rank": 374,
+     "rating": 189.8,
      "team": "ESS"
     }
    ]
@@ -115325,7 +115325,7 @@
     },
     {
      "year": 2026,
-     "rank": 442,
+     "rank": 437,
      "rating": 133.4,
      "team": "PORT"
     }
@@ -115437,8 +115437,8 @@
     },
     {
      "year": 2026,
-     "rank": 101,
-     "rating": 363.7,
+     "rank": 106,
+     "rating": 357.7,
      "team": "ESS"
     }
    ]
@@ -115809,8 +115809,8 @@
     },
     {
      "year": 2026,
-     "rank": 605,
-     "rating": 40.6,
+     "rank": 571,
+     "rating": 53.7,
      "team": "NMFC"
     }
    ]
@@ -116240,8 +116240,8 @@
     },
     {
      "year": 2026,
-     "rank": 91,
-     "rating": 375.5,
+     "rank": 87,
+     "rating": 376.8,
      "team": "NMFC"
     }
    ]
@@ -116541,8 +116541,8 @@
     },
     {
      "year": 2026,
-     "rank": 324,
-     "rating": 229.3,
+     "rank": 351,
+     "rating": 207.3,
      "team": "NMFC"
     }
    ]
@@ -117182,8 +117182,8 @@
     },
     {
      "year": 2026,
-     "rank": 305,
-     "rating": 245.4,
+     "rank": 313,
+     "rating": 236.7,
      "team": "NMFC"
     }
    ]
@@ -117247,8 +117247,8 @@
     },
     {
      "year": 2026,
-     "rank": 142,
-     "rating": 345.6,
+     "rank": 294,
+     "rating": 247.9,
      "team": "HAW"
     }
    ]
@@ -117498,8 +117498,8 @@
     },
     {
      "year": 2026,
-     "rank": 521,
-     "rating": 87.2,
+     "rank": 565,
+     "rating": 54.1,
      "team": "PORT"
     }
    ]
@@ -117709,8 +117709,8 @@
     },
     {
      "year": 2026,
-     "rank": 238,
-     "rating": 278.5,
+     "rank": 226,
+     "rating": 294.8,
      "team": "HAW"
     }
    ]
@@ -117774,8 +117774,8 @@
     },
     {
      "year": 2026,
-     "rank": 47,
-     "rating": 431.5,
+     "rank": 59,
+     "rating": 415.2,
      "team": "STK"
     }
    ]
@@ -117904,8 +117904,8 @@
     },
     {
      "year": 2026,
-     "rank": 647,
-     "rating": 22.6,
+     "rank": 680,
+     "rating": 5.9,
      "team": "PORT"
     }
    ]
@@ -118187,8 +118187,8 @@
     },
     {
      "year": 2026,
-     "rank": 150,
-     "rating": 338.3,
+     "rank": 134,
+     "rating": 341.2,
      "team": "HAW"
     }
    ]
@@ -118269,8 +118269,8 @@
     },
     {
      "year": 2026,
-     "rank": 323,
-     "rating": 230.6,
+     "rank": 390,
+     "rating": 174.7,
      "team": "ESS"
     }
    ]
@@ -118385,8 +118385,8 @@
     },
     {
      "year": 2026,
-     "rank": 478,
-     "rating": 82.8,
+     "rank": 354,
+     "rating": 206.2,
      "team": "HAW"
     }
    ]
@@ -118591,8 +118591,8 @@
     },
     {
      "year": 2026,
-     "rank": 77,
-     "rating": 385.5,
+     "rank": 80,
+     "rating": 382.3,
      "team": "PORT"
     }
    ]
@@ -118656,8 +118656,8 @@
     },
     {
      "year": 2026,
-     "rank": 485,
-     "rating": 108.9,
+     "rank": 471,
+     "rating": 109.3,
      "team": "ESS"
     }
    ]
@@ -118808,8 +118808,8 @@
     },
     {
      "year": 2026,
-     "rank": 447,
-     "rating": 129.8,
+     "rank": 427,
+     "rating": 140.6,
      "team": "NMFC"
     }
    ]
@@ -118902,8 +118902,8 @@
     },
     {
      "year": 2026,
-     "rank": 363,
-     "rating": 199.8,
+     "rank": 327,
+     "rating": 224.8,
      "team": "PORT"
     }
    ]
@@ -119408,8 +119408,8 @@
     },
     {
      "year": 2026,
-     "rank": 189,
-     "rating": 309.3,
+     "rank": 190,
+     "rating": 316.2,
      "team": "HAW"
     }
    ]
@@ -120710,8 +120710,8 @@
     },
     {
      "year": 2026,
-     "rank": 251,
-     "rating": 278.4,
+     "rank": 272,
+     "rating": 264.9,
      "team": "NMFC"
     }
    ]
@@ -120934,8 +120934,8 @@
     },
     {
      "year": 2026,
-     "rank": 166,
-     "rating": 327.3,
+     "rank": 199,
+     "rating": 310.6,
      "team": "STK"
     }
    ]
@@ -121052,8 +121052,8 @@
     },
     {
      "year": 2026,
-     "rank": 494,
-     "rating": 82.8,
+     "rank": 620,
+     "rating": 28.8,
      "team": "STK"
     }
    ]
@@ -121441,8 +121441,8 @@
     },
     {
      "year": 2026,
-     "rank": 228,
-     "rating": 292.5,
+     "rank": 255,
+     "rating": 278.0,
      "team": "STK"
     }
    ]
@@ -121500,8 +121500,8 @@
     },
     {
      "year": 2026,
-     "rank": 405,
-     "rating": 162.3,
+     "rank": 433,
+     "rating": 136.0,
      "team": "NMFC"
     }
    ]
@@ -121559,8 +121559,8 @@
     },
     {
      "year": 2026,
-     "rank": 540,
-     "rating": 70.8,
+     "rank": 536,
+     "rating": 71.0,
      "team": "ESS"
     }
    ]
@@ -121736,8 +121736,8 @@
     },
     {
      "year": 2026,
-     "rank": 342,
-     "rating": 213.1,
+     "rank": 406,
+     "rating": 159.2,
      "team": "STK"
     }
    ]
@@ -122260,8 +122260,8 @@
     },
     {
      "year": 2026,
-     "rank": 205,
-     "rating": 308.4,
+     "rank": 128,
+     "rating": 345.4,
      "team": "GWS"
     }
    ]
@@ -122319,8 +122319,8 @@
     },
     {
      "year": 2026,
-     "rank": 143,
-     "rating": 341.1,
+     "rank": 217,
+     "rating": 297.9,
      "team": "GWS"
     }
    ]
@@ -122528,8 +122528,8 @@
     },
     {
      "year": 2026,
-     "rank": 18,
-     "rating": 525.1,
+     "rank": 23,
+     "rating": 514.3,
      "team": "NMFC"
     }
    ]
@@ -122628,8 +122628,8 @@
     },
     {
      "year": 2026,
-     "rank": 233,
-     "rating": 289.4,
+     "rank": 209,
+     "rating": 305.7,
      "team": "PORT"
     }
    ]
@@ -123291,8 +123291,8 @@
     },
     {
      "year": 2026,
-     "rank": 68,
-     "rating": 407.1,
+     "rank": 133,
+     "rating": 344.1,
      "team": "STK"
     }
    ]
@@ -123536,7 +123536,7 @@
     },
     {
      "year": 2026,
-     "rank": 661,
+     "rank": 656,
      "rating": 16.1,
      "team": "NMFC"
     }
@@ -123595,8 +123595,8 @@
     },
     {
      "year": 2026,
-     "rank": 59,
-     "rating": 425.7,
+     "rank": 98,
+     "rating": 364.9,
      "team": "HAW"
     }
    ]
@@ -124195,8 +124195,8 @@
     },
     {
      "year": 2026,
-     "rank": 489,
-     "rating": 106.9,
+     "rank": 410,
+     "rating": 158.6,
      "team": "PORT"
     }
    ]
@@ -124400,7 +124400,7 @@
     {
      "year": 2026,
      "rank": 9,
-     "rating": 561.8,
+     "rating": 566.8,
      "team": "NMFC"
     }
    ]
@@ -124550,8 +124550,8 @@
     },
     {
      "year": 2026,
-     "rank": 69,
-     "rating": 403.5,
+     "rank": 75,
+     "rating": 387.4,
      "team": "HAW"
     }
    ]
@@ -124801,8 +124801,8 @@
     },
     {
      "year": 2026,
-     "rank": 110,
-     "rating": 356.9,
+     "rank": 140,
+     "rating": 341.7,
      "team": "GWS"
     }
    ]
@@ -125155,8 +125155,8 @@
     },
     {
      "year": 2026,
-     "rank": 241,
-     "rating": 284.5,
+     "rank": 115,
+     "rating": 352.9,
      "team": "PORT"
     }
    ]
@@ -125437,8 +125437,8 @@
     },
     {
      "year": 2026,
-     "rank": 69,
-     "rating": 406.7,
+     "rank": 73,
+     "rating": 397.1,
      "team": "STK"
     }
    ]
@@ -125513,7 +125513,7 @@
     },
     {
      "year": 2026,
-     "rank": 271,
+     "rank": 276,
      "rating": 263.3,
      "team": "ESS"
     }
@@ -125566,7 +125566,7 @@
     },
     {
      "year": 2026,
-     "rank": 7,
+     "rank": 5,
      "rating": 591.1,
      "team": "PORT"
     }
@@ -125725,8 +125725,8 @@
     },
     {
      "year": 2026,
-     "rank": 482,
-     "rating": 109.9,
+     "rank": 435,
+     "rating": 134.7,
      "team": "PORT"
     }
    ]
@@ -126475,8 +126475,8 @@
     },
     {
      "year": 2026,
-     "rank": 547,
-     "rating": 67.7,
+     "rank": 521,
+     "rating": 86.1,
      "team": "NMFC"
     }
    ]
@@ -126874,8 +126874,8 @@
     },
     {
      "year": 2026,
-     "rank": 428,
-     "rating": 131.4,
+     "rank": 420,
+     "rating": 151.2,
      "team": "STK"
     }
    ]
@@ -127032,8 +127032,8 @@
     },
     {
      "year": 2026,
-     "rank": 294,
-     "rating": 252.8,
+     "rank": 235,
+     "rating": 289.5,
      "team": "ESS"
     }
    ]
@@ -127207,8 +127207,8 @@
     },
     {
      "year": 2026,
-     "rank": 131,
-     "rating": 347.5,
+     "rank": 110,
+     "rating": 353.8,
      "team": "GWS"
     }
    ]
@@ -127342,8 +127342,8 @@
     },
     {
      "year": 2026,
-     "rank": 539,
-     "rating": 39.5,
+     "rank": 426,
+     "rating": 140.7,
      "team": "HAW"
     }
    ]
@@ -128148,8 +128148,8 @@
     },
     {
      "year": 2026,
-     "rank": 238,
-     "rating": 292.4,
+     "rank": 223,
+     "rating": 294.9,
      "team": "GWS"
     }
    ]
@@ -128271,8 +128271,8 @@
     },
     {
      "year": 2026,
-     "rank": 560,
-     "rating": 41.8,
+     "rank": null,
+     "rating": 0.0,
      "team": "STK"
     }
    ]
@@ -128463,8 +128463,8 @@
     },
     {
      "year": 2026,
-     "rank": 172,
-     "rating": 326.7,
+     "rank": 169,
+     "rating": 327.8,
      "team": "GWS"
     }
    ]
@@ -128818,8 +128818,8 @@
     },
     {
      "year": 2026,
-     "rank": 64,
-     "rating": 410.5,
+     "rank": 57,
+     "rating": 417.0,
      "team": "GWS"
     }
    ]
@@ -129487,8 +129487,8 @@
     },
     {
      "year": 2026,
-     "rank": 290,
-     "rating": 252.9,
+     "rank": 214,
+     "rating": 300.7,
      "team": "GWS"
     }
    ]
@@ -129672,8 +129672,8 @@
     },
     {
      "year": 2026,
-     "rank": 69,
-     "rating": 402.3,
+     "rank": 87,
+     "rating": 373.0,
      "team": "PORT"
     }
    ]
@@ -130005,8 +130005,8 @@
     },
     {
      "year": 2026,
-     "rank": 256,
-     "rating": 270.0,
+     "rank": 360,
+     "rating": 202.6,
      "team": "HAW"
     }
    ]
@@ -130193,8 +130193,8 @@
     },
     {
      "year": 2026,
-     "rank": 35,
-     "rating": 459.5,
+     "rank": 41,
+     "rating": 445.4,
      "team": "GWS"
     }
    ]
@@ -130369,8 +130369,8 @@
     },
     {
      "year": 2026,
-     "rank": 310,
-     "rating": 237.7,
+     "rank": 328,
+     "rating": 222.9,
      "team": "PORT"
     }
    ]
@@ -130463,8 +130463,8 @@
     },
     {
      "year": 2026,
-     "rank": 285,
-     "rating": 258.3,
+     "rank": 295,
+     "rating": 247.6,
      "team": "NMFC"
     }
    ]
@@ -130510,8 +130510,8 @@
     },
     {
      "year": 2026,
-     "rank": 17,
-     "rating": 537.3,
+     "rank": 24,
+     "rating": 489.2,
      "team": "GWS"
     }
    ]
@@ -130680,8 +130680,8 @@
     },
     {
      "year": 2026,
-     "rank": 98,
-     "rating": 373.0,
+     "rank": 137,
+     "rating": 342.5,
      "team": "STK"
     }
    ]
@@ -130850,8 +130850,8 @@
     },
     {
      "year": 2026,
-     "rank": 330,
-     "rating": 230.3,
+     "rank": 347,
+     "rating": 209.9,
      "team": "GWS"
     }
    ]
@@ -130953,8 +130953,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 596,
+     "rating": 42.5,
      "team": "HAW"
     }
    ]
@@ -131281,8 +131281,8 @@
     },
     {
      "year": 2026,
-     "rank": 423,
-     "rating": 138.4,
+     "rank": 543,
+     "rating": 64.4,
      "team": "STK"
     }
    ]
@@ -131328,8 +131328,8 @@
     },
     {
      "year": 2026,
-     "rank": 427,
-     "rating": 128.3,
+     "rank": 460,
+     "rating": 116.1,
      "team": "HAW"
     }
    ]
@@ -131439,8 +131439,8 @@
     },
     {
      "year": 2026,
-     "rank": 397,
-     "rating": 163.2,
+     "rank": 354,
+     "rating": 205.1,
      "team": "STK"
     }
    ]
@@ -131642,8 +131642,8 @@
     },
     {
      "year": 2026,
-     "rank": 358,
-     "rating": 203.4,
+     "rank": 334,
+     "rating": 220.1,
      "team": "PORT"
     }
    ]
@@ -131932,8 +131932,8 @@
     },
     {
      "year": 2026,
-     "rank": 187,
-     "rating": 313.2,
+     "rank": 202,
+     "rating": 309.9,
      "team": "PORT"
     }
    ]
@@ -132280,8 +132280,8 @@
     },
     {
      "year": 2026,
-     "rank": 282,
-     "rating": 258.7,
+     "rank": 285,
+     "rating": 253.2,
      "team": "ESS"
     }
    ]
@@ -132431,8 +132431,8 @@
     },
     {
      "year": 2026,
-     "rank": 549,
-     "rating": 65.8,
+     "rank": 515,
+     "rating": 86.0,
      "team": "ESS"
     }
    ]
@@ -132517,8 +132517,8 @@
     },
     {
      "year": 2026,
-     "rank": 423,
-     "rating": 148.3,
+     "rank": 407,
+     "rating": 159.6,
      "team": "ESS"
     }
    ]
@@ -132658,8 +132658,8 @@
     },
     {
      "year": 2026,
-     "rank": 284,
-     "rating": 258.4,
+     "rank": 280,
+     "rating": 261.2,
      "team": "NMFC"
     }
    ]
@@ -133085,8 +133085,8 @@
     },
     {
      "year": 2026,
-     "rank": 572,
-     "rating": 57.1,
+     "rank": 537,
+     "rating": 71.0,
      "team": "ESS"
     }
    ]
@@ -133167,8 +133167,8 @@
     },
     {
      "year": 2026,
-     "rank": 298,
-     "rating": 250.2,
+     "rank": 301,
+     "rating": 241.5,
      "team": "ESS"
     }
    ]
@@ -133272,8 +133272,8 @@
     },
     {
      "year": 2026,
-     "rank": 272,
-     "rating": 263.1,
+     "rank": 234,
+     "rating": 289.8,
      "team": "NMFC"
     }
    ]
@@ -133793,8 +133793,8 @@
     },
     {
      "year": 2026,
-     "rank": 302,
-     "rating": 248.1,
+     "rank": 282,
+     "rating": 257.5,
      "team": "PORT"
     }
    ]
@@ -133834,8 +133834,8 @@
     },
     {
      "year": 2026,
-     "rank": 46,
-     "rating": 437.4,
+     "rank": 33,
+     "rating": 458.4,
      "team": "ESS"
     }
    ]
@@ -133875,8 +133875,8 @@
     },
     {
      "year": 2026,
-     "rank": 170,
-     "rating": 325.4,
+     "rank": 207,
+     "rating": 306.4,
      "team": "STK"
     }
    ]
@@ -134109,8 +134109,8 @@
     },
     {
      "year": 2026,
-     "rank": 29,
-     "rating": 492.8,
+     "rank": 24,
+     "rating": 494.7,
      "team": "HAW"
     }
    ]
@@ -134179,8 +134179,8 @@
     },
     {
      "year": 2026,
-     "rank": 516,
-     "rating": 76.8,
+     "rank": 497,
+     "rating": 94.9,
      "team": "GWS"
     }
    ]
@@ -134261,8 +134261,8 @@
     },
     {
      "year": 2026,
-     "rank": 146,
-     "rating": 339.8,
+     "rank": 154,
+     "rating": 333.5,
      "team": "HAW"
     }
    ]
@@ -134611,8 +134611,8 @@
     },
     {
      "year": 2026,
-     "rank": 311,
-     "rating": 237.6,
+     "rank": 331,
+     "rating": 222.1,
      "team": "PORT"
     }
    ]
@@ -134774,8 +134774,8 @@
     },
     {
      "year": 2026,
-     "rank": 314,
-     "rating": 235.7,
+     "rank": 367,
+     "rating": 199.2,
      "team": "ESS"
     }
    ]
@@ -135031,8 +135031,8 @@
     },
     {
      "year": 2026,
-     "rank": 413,
-     "rating": 156.1,
+     "rank": 442,
+     "rating": 128.0,
      "team": "PORT"
     }
    ]
@@ -135359,7 +135359,7 @@
     },
     {
      "year": 2026,
-     "rank": 601,
+     "rank": 592,
      "rating": 41.3,
      "team": "ESS"
     }
@@ -135464,8 +135464,8 @@
     },
     {
      "year": 2026,
-     "rank": 561,
-     "rating": 61.3,
+     "rank": 545,
+     "rating": 64.2,
      "team": "PORT"
     }
    ]
@@ -135650,7 +135650,7 @@
     {
      "year": 2026,
      "rank": 477,
-     "rating": 94.1,
+     "rating": 106.4,
      "team": "STK"
     }
    ]
@@ -135920,8 +135920,8 @@
     },
     {
      "year": 2026,
-     "rank": 377,
-     "rating": 183.5,
+     "rank": 334,
+     "rating": 218.5,
      "team": "GWS"
     }
    ]
@@ -136542,8 +136542,8 @@
     },
     {
      "year": 2026,
-     "rank": 368,
-     "rating": 193.8,
+     "rank": 263,
+     "rating": 272.6,
      "team": "ESS"
     }
    ]
@@ -136577,8 +136577,8 @@
     },
     {
      "year": 2026,
-     "rank": 227,
-     "rating": 285.5,
+     "rank": 142,
+     "rating": 339.5,
      "team": "HAW"
     }
    ]
@@ -136612,8 +136612,8 @@
     },
     {
      "year": 2026,
-     "rank": 130,
-     "rating": 354.0,
+     "rank": 68,
+     "rating": 402.4,
      "team": "HAW"
     }
    ]
@@ -136717,8 +136717,8 @@
     },
     {
      "year": 2026,
-     "rank": 50,
-     "rating": 429.6,
+     "rank": 54,
+     "rating": 424.7,
      "team": "PORT"
     }
    ]
@@ -136752,8 +136752,8 @@
     },
     {
      "year": 2026,
-     "rank": 128,
-     "rating": 344.6,
+     "rank": 141,
+     "rating": 339.8,
      "team": "NMFC"
     }
    ]
@@ -136851,8 +136851,8 @@
     },
     {
      "year": 2026,
-     "rank": 13,
-     "rating": 545.7,
+     "rank": 7,
+     "rating": 585.8,
      "team": "STK"
     }
    ]
@@ -136957,7 +136957,7 @@
     {
      "year": 2026,
      "rank": 227,
-     "rating": 293.5,
+     "rating": 293.3,
      "team": "STK"
     }
    ]
@@ -137066,8 +137066,8 @@
     },
     {
      "year": 2026,
-     "rank": 535,
-     "rating": 41.1,
+     "rank": 561,
+     "rating": 60.1,
      "team": "HAW"
     }
    ]
@@ -137101,8 +137101,8 @@
     },
     {
      "year": 2026,
-     "rank": 176,
-     "rating": 321.5,
+     "rank": 238,
+     "rating": 289.1,
      "team": "PORT"
     }
    ]
@@ -137188,8 +137188,8 @@
     },
     {
      "year": 2026,
-     "rank": 161,
-     "rating": 331.6,
+     "rank": 175,
+     "rating": 323.4,
      "team": "HAW"
     }
    ]
@@ -137258,8 +137258,8 @@
     },
     {
      "year": 2026,
-     "rank": 249,
-     "rating": 280.9,
+     "rank": 243,
+     "rating": 287.0,
      "team": "STK"
     }
    ]
@@ -137398,8 +137398,8 @@
     },
     {
      "year": 2026,
-     "rank": 20,
-     "rating": 520.5,
+     "rank": 21,
+     "rating": 514.5,
      "team": "GWS"
     }
    ]
@@ -137613,8 +137613,8 @@
     },
     {
      "year": 2026,
-     "rank": 676,
-     "rating": 12.6,
+     "rank": 655,
+     "rating": 16.6,
      "team": "NMFC"
     }
    ]
@@ -137747,8 +137747,8 @@
     },
     {
      "year": 2026,
-     "rank": 427,
-     "rating": 137.0,
+     "rank": 433,
+     "rating": 138.9,
      "team": "GWS"
     }
    ]
@@ -138124,8 +138124,8 @@
     },
     {
      "year": 2026,
-     "rank": 633,
-     "rating": 28.1,
+     "rank": 634,
+     "rating": 24.4,
      "team": "NMFC"
     }
    ]
@@ -138918,8 +138918,8 @@
     },
     {
      "year": 2026,
-     "rank": 432,
-     "rating": 140.2,
+     "rank": 497,
+     "rating": 92.1,
      "team": "PORT"
     }
    ]
@@ -139485,8 +139485,8 @@
     },
     {
      "year": 2026,
-     "rank": 562,
-     "rating": 28.6,
+     "rank": 616,
+     "rating": 31.6,
      "team": "HAW"
     }
    ]
@@ -139553,7 +139553,7 @@
     },
     {
      "year": 2026,
-     "rank": 481,
+     "rank": 470,
      "rating": 110.4,
      "team": "PORT"
     }
@@ -139582,8 +139582,8 @@
     },
     {
      "year": 2026,
-     "rank": 53,
-     "rating": 425.3,
+     "rank": 56,
+     "rating": 422.8,
      "team": "NMFC"
     }
    ]
@@ -139640,8 +139640,8 @@
     },
     {
      "year": 2026,
-     "rank": 420,
-     "rating": 141.3,
+     "rank": 383,
+     "rating": 180.6,
      "team": "STK"
     }
    ]
@@ -139727,8 +139727,8 @@
     },
     {
      "year": 2026,
-     "rank": 73,
-     "rating": 400.3,
+     "rank": 110,
+     "rating": 354.0,
      "team": "HAW"
     }
    ]
@@ -139866,8 +139866,8 @@
     },
     {
      "year": 2026,
-     "rank": 299,
-     "rating": 248.8,
+     "rank": 294,
+     "rating": 249.1,
      "team": "STK"
     }
    ]
@@ -139953,8 +139953,8 @@
     },
     {
      "year": 2026,
-     "rank": 270,
-     "rating": 261.7,
+     "rank": 206,
+     "rating": 304.0,
      "team": "HAW"
     }
    ]
@@ -139982,8 +139982,8 @@
     },
     {
      "year": 2026,
-     "rank": 165,
-     "rating": 326.6,
+     "rank": 182,
+     "rating": 320.5,
      "team": "NMFC"
     }
    ]
@@ -140121,8 +140121,8 @@
     },
     {
      "year": 2026,
-     "rank": 501,
-     "rating": 87.8,
+     "rank": 458,
+     "rating": 116.8,
      "team": "GWS"
     }
    ]
@@ -140150,8 +140150,8 @@
     },
     {
      "year": 2026,
-     "rank": 223,
-     "rating": 301.9,
+     "rank": 210,
+     "rating": 302.3,
      "team": "GWS"
     }
    ]
@@ -140208,7 +140208,7 @@
     },
     {
      "year": 2026,
-     "rank": 499,
+     "rank": 484,
      "rating": 102.5,
      "team": "ESS"
     }
@@ -140254,8 +140254,8 @@
     },
     {
      "year": 2026,
-     "rank": 544,
-     "rating": 36.7,
+     "rank": 617,
+     "rating": 31.2,
      "team": "HAW"
     }
    ]
@@ -140404,8 +140404,8 @@
     },
     {
      "year": 2026,
-     "rank": 566,
-     "rating": 24.8,
+     "rank": 525,
+     "rating": 83.8,
      "team": "HAW"
     }
    ]
@@ -140433,8 +140433,8 @@
     },
     {
      "year": 2026,
-     "rank": 439,
-     "rating": 129.7,
+     "rank": 479,
+     "rating": 104.1,
      "team": "GWS"
     }
    ]
@@ -140629,8 +140629,8 @@
     },
     {
      "year": 2026,
-     "rank": 212,
-     "rating": 301.3,
+     "rank": 229,
+     "rating": 292.3,
      "team": "PORT"
     }
    ]
@@ -140703,8 +140703,8 @@
     },
     {
      "year": 2026,
-     "rank": 531,
-     "rating": 57.8,
+     "rank": 552,
+     "rating": 61.4,
      "team": "STK"
     }
    ]
@@ -141052,8 +141052,8 @@
     },
     {
      "year": 2026,
-     "rank": 118,
-     "rating": 350.9,
+     "rank": 194,
+     "rating": 311.7,
      "team": "GWS"
     }
    ]
@@ -141358,8 +141358,8 @@
     },
     {
      "year": 2026,
-     "rank": 551,
-     "rating": 63.8,
+     "rank": 527,
+     "rating": 81.6,
      "team": "NMFC"
     }
    ]
@@ -141525,7 +141525,7 @@
     },
     {
      "year": 2026,
-     "rank": 697,
+     "rank": 685,
      "rating": 5.0,
      "team": "ESS"
     }
@@ -141617,7 +141617,7 @@
     },
     {
      "year": 2026,
-     "rank": 419,
+     "rank": 418,
      "rating": 150.8,
      "team": "NMFC"
     }
@@ -141761,8 +141761,8 @@
     },
     {
      "year": 2026,
-     "rank": 554,
-     "rating": 58.9,
+     "rank": 544,
+     "rating": 66.7,
      "team": "GWS"
     }
    ]
@@ -141915,8 +141915,8 @@
     },
     {
      "year": 2026,
-     "rank": 485,
-     "rating": 96.9,
+     "rank": 491,
+     "rating": 97.5,
      "team": "GWS"
     }
    ]
@@ -142086,8 +142086,8 @@
     },
     {
      "year": 2026,
-     "rank": 266,
-     "rating": 268.3,
+     "rank": 189,
+     "rating": 315.7,
      "team": "STK"
     }
    ]
@@ -142155,8 +142155,8 @@
     },
     {
      "year": 2026,
-     "rank": 209,
-     "rating": 303.2,
+     "rank": 196,
+     "rating": 308.5,
      "team": "NMFC"
     }
    ]
@@ -142201,8 +142201,8 @@
     },
     {
      "year": 2026,
-     "rank": 119,
-     "rating": 360.8,
+     "rank": 34,
+     "rating": 465.6,
      "team": "HAW"
     }
    ]
@@ -142316,8 +142316,8 @@
     },
     {
      "year": 2026,
-     "rank": 415,
-     "rating": 140.1,
+     "rank": 493,
+     "rating": 101.8,
      "team": "HAW"
     }
    ]
@@ -142362,8 +142362,8 @@
     },
     {
      "year": 2026,
-     "rank": 340,
-     "rating": 215.4,
+     "rank": 320,
+     "rating": 231.0,
      "team": "PORT"
     }
    ]
@@ -142385,8 +142385,8 @@
     },
     {
      "year": 2026,
-     "rank": 495,
-     "rating": 103.5,
+     "rank": 485,
+     "rating": 104.0,
      "team": "NMFC"
     }
    ]
@@ -142500,8 +142500,8 @@
     },
     {
      "year": 2026,
-     "rank": 325,
-     "rating": 229.2,
+     "rank": 339,
+     "rating": 216.4,
      "team": "ESS"
     }
    ]
@@ -142546,8 +142546,8 @@
     },
     {
      "year": 2026,
-     "rank": 304,
-     "rating": 247.1,
+     "rank": 104,
+     "rating": 357.4,
      "team": "STK"
     }
    ]
@@ -142638,8 +142638,8 @@
     },
     {
      "year": 2026,
-     "rank": 226,
-     "rating": 295.5,
+     "rank": 220,
+     "rating": 296.5,
      "team": "ESS"
     }
    ]
@@ -142725,7 +142725,7 @@
     {
      "year": 2026,
      "rank": 159,
-     "rating": 332.6,
+     "rating": 331.3,
      "team": "GWS"
     }
    ]
@@ -142810,8 +142810,8 @@
     },
     {
      "year": 2026,
-     "rank": 571,
-     "rating": 57.5,
+     "rank": 590,
+     "rating": 44.8,
      "team": "NMFC"
     }
    ]
@@ -142890,8 +142890,8 @@
     },
     {
      "year": 2026,
-     "rank": 588,
-     "rating": 33.7,
+     "rank": 561,
+     "rating": 55.9,
      "team": "STK"
     }
    ]
@@ -142913,8 +142913,8 @@
     },
     {
      "year": 2026,
-     "rank": 444,
-     "rating": 133.0,
+     "rank": 456,
+     "rating": 119.7,
      "team": "NMFC"
     }
    ]
@@ -142982,8 +142982,8 @@
     },
     {
      "year": 2026,
-     "rank": 538,
-     "rating": 52.7,
+     "rank": 573,
+     "rating": 50.4,
      "team": "STK"
     }
    ]
@@ -143005,8 +143005,8 @@
     },
     {
      "year": 2026,
-     "rank": 562,
-     "rating": 60.8,
+     "rank": 582,
+     "rating": 45.9,
      "team": "PORT"
     }
    ]
@@ -143119,7 +143119,7 @@
     },
     {
      "year": 2026,
-     "rank": 515,
+     "rank": 510,
      "rating": 90.1,
      "team": "ESS"
     }
@@ -143215,8 +143215,8 @@
     },
     {
      "year": 2026,
-     "rank": 122,
-     "rating": 356.3,
+     "rank": 39,
+     "rating": 452.9,
      "team": "STK"
     }
    ]
@@ -143307,8 +143307,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 682,
+     "rating": 7.3,
      "team": "HAW"
     }
    ]
@@ -143330,8 +143330,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 662,
+     "rating": 14.1,
      "team": "HAW"
     }
    ]
@@ -143708,8 +143708,8 @@
     },
     {
      "year": 2026,
-     "rank": 655,
-     "rating": 18.4,
+     "rank": 682,
+     "rating": 5.9,
      "team": "PORT"
     }
    ]
@@ -143800,8 +143800,8 @@
     },
     {
      "year": 2026,
-     "rank": 626,
-     "rating": 31.4,
+     "rank": 666,
+     "rating": 11.5,
      "team": "ESS"
     }
    ]
@@ -143995,7 +143995,7 @@
     },
     {
      "year": 2026,
-     "rank": 684,
+     "rank": 675,
      "rating": 10.5,
      "team": "NMFC"
     }
@@ -144041,8 +144041,8 @@
     },
     {
      "year": 2026,
-     "rank": 424,
-     "rating": 139.9,
+     "rank": 418,
+     "rating": 154.9,
      "team": "GWS"
     }
    ]
@@ -144087,8 +144087,8 @@
     },
     {
      "year": 2026,
-     "rank": 325,
-     "rating": 232.6,
+     "rank": 310,
+     "rating": 238.7,
      "team": "GWS"
     }
    ]
@@ -144179,8 +144179,8 @@
     },
     {
      "year": 2026,
-     "rank": 582,
-     "rating": 34.9,
+     "rank": 551,
+     "rating": 61.8,
      "team": "STK"
     }
    ]
@@ -144327,8 +144327,8 @@
     },
     {
      "year": 2026,
-     "rank": 258,
-     "rating": 271.6,
+     "rank": 280,
+     "rating": 259.9,
      "team": "ESS"
     }
    ]
@@ -144395,8 +144395,8 @@
     },
     {
      "year": 2026,
-     "rank": 237,
-     "rating": 288.7,
+     "rank": 244,
+     "rating": 282.9,
      "team": "NMFC"
     }
    ]
@@ -144474,8 +144474,8 @@
     },
     {
      "year": 2026,
-     "rank": 448,
-     "rating": 129.8,
+     "rank": 478,
+     "rating": 105.0,
      "team": "PORT"
     }
    ]
@@ -144542,8 +144542,8 @@
     },
     {
      "year": 2026,
-     "rank": 509,
-     "rating": 97.8,
+     "rank": 522,
+     "rating": 80.7,
      "team": "ESS"
     }
    ]
@@ -144627,8 +144627,8 @@
     },
     {
      "year": 2026,
-     "rank": 525,
-     "rating": 85.8,
+     "rank": 530,
+     "rating": 75.1,
      "team": "ESS"
     }
    ]
@@ -144678,8 +144678,8 @@
     },
     {
      "year": 2026,
-     "rank": 359,
-     "rating": 201.0,
+     "rank": 412,
+     "rating": 157.3,
      "team": "PORT"
     }
    ]
@@ -144712,7 +144712,7 @@
     },
     {
      "year": 2026,
-     "rank": 628,
+     "rank": 635,
      "rating": 23.0,
      "team": "GWS"
     }
@@ -144746,7 +144746,7 @@
     },
     {
      "year": 2026,
-     "rank": 618,
+     "rank": 611,
      "rating": 34.6,
      "team": "PORT"
     }
@@ -144780,8 +144780,8 @@
     },
     {
      "year": 2026,
-     "rank": 466,
-     "rating": 120.5,
+     "rank": 490,
+     "rating": 97.7,
      "team": "ESS"
     }
    ]
@@ -144797,8 +144797,8 @@
     },
     {
      "year": 2026,
-     "rank": 357,
-     "rating": 205.2,
+     "rank": 369,
+     "rating": 196.2,
      "team": "ESS"
     }
    ]
@@ -144882,7 +144882,7 @@
     },
     {
      "year": 2026,
-     "rank": 474,
+     "rank": 461,
      "rating": 113.9,
      "team": "ESS"
     }
@@ -144899,7 +144899,7 @@
     },
     {
      "year": 2026,
-     "rank": 639,
+     "rank": 622,
      "rating": 26.7,
      "team": "PORT"
     }
@@ -145080,7 +145080,7 @@
     },
     {
      "year": 2026,
-     "rank": 588,
+     "rank": 577,
      "rating": 49.4,
      "team": "ESS"
     }
@@ -145097,8 +145097,8 @@
     },
     {
      "year": 2026,
-     "rank": 635,
-     "rating": 17.3,
+     "rank": 655,
+     "rating": 14.2,
      "team": "GWS"
     }
    ]
@@ -145114,7 +145114,7 @@
     },
     {
      "year": 2026,
-     "rank": 690,
+     "rank": 683,
      "rating": 7.2,
      "team": "NMFC"
     }
@@ -145131,8 +145131,8 @@
     },
     {
      "year": 2026,
-     "rank": 478,
-     "rating": 112.3,
+     "rank": 488,
+     "rating": 97.4,
      "team": "PORT"
     }
    ]
@@ -145182,7 +145182,7 @@
     },
     {
      "year": 2026,
-     "rank": 599,
+     "rank": 587,
      "rating": 42.6,
      "team": "ESS"
     }
@@ -145233,8 +145233,8 @@
     },
     {
      "year": 2026,
-     "rank": 580,
-     "rating": 53.4,
+     "rank": 631,
+     "rating": 24.7,
      "team": "NMFC"
     }
    ]
@@ -145352,7 +145352,7 @@
     },
     {
      "year": 2026,
-     "rank": 673,
+     "rank": 700,
      "rating": -1.0,
      "team": "STK"
     }
@@ -145403,8 +145403,8 @@
     },
     {
      "year": 2026,
-     "rank": 624,
-     "rating": 32.0,
+     "rank": 694,
+     "rating": 2.7,
      "team": "PORT"
     }
    ]
@@ -145499,7 +145499,7 @@
     },
     {
      "year": 2026,
-     "rank": 483,
+     "rank": 472,
      "rating": 109.3,
      "team": "PORT"
     }
@@ -145533,7 +145533,7 @@
     },
     {
      "year": 2026,
-     "rank": 682,
+     "rank": 693,
      "rating": 3.0,
      "team": "GWS"
     }
@@ -145629,8 +145629,8 @@
     },
     {
      "year": 2026,
-     "rank": 551,
-     "rating": 46.7,
+     "rank": 564,
+     "rating": 54.2,
      "team": "STK"
     }
    ]
@@ -145646,8 +145646,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 625,
+     "rating": 28.4,
      "team": "GWS"
     }
    ]
@@ -145697,8 +145697,8 @@
     },
     {
      "year": 2026,
-     "rank": 661,
-     "rating": 8.4,
+     "rank": 650,
+     "rating": 15.2,
      "team": "GWS"
     }
    ]
@@ -145759,8 +145759,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 601,
+     "rating": 40.8,
      "team": "HAW"
     }
    ]
@@ -145810,7 +145810,7 @@
     },
     {
      "year": 2026,
-     "rank": 482,
+     "rank": 501,
      "rating": 90.4,
      "team": "STK"
     }
@@ -145929,8 +145929,8 @@
     },
     {
      "year": 2026,
-     "rank": 504,
-     "rating": 74.2,
+     "rank": 511,
+     "rating": 85.4,
      "team": "STK"
     }
    ]
@@ -145946,8 +145946,8 @@
     },
     {
      "year": 2026,
-     "rank": 319,
-     "rating": 233.0,
+     "rank": 338,
+     "rating": 214.9,
      "team": "NMFC"
     }
    ]
@@ -145980,8 +145980,8 @@
     },
     {
      "year": 2026,
-     "rank": 644,
-     "rating": 25.2,
+     "rank": 683,
+     "rating": 5.8,
      "team": "ESS"
     }
    ]
@@ -146133,8 +146133,8 @@
     },
     {
      "year": 2026,
-     "rank": null,
-     "rating": 0.0,
+     "rank": 671,
+     "rating": 11.4,
      "team": "HAW"
     }
    ]
@@ -146201,8 +146201,8 @@
     },
     {
      "year": 2026,
-     "rank": 457,
-     "rating": 124.9,
+     "rank": 509,
+     "rating": 86.8,
      "team": "PORT"
     }
    ]
@@ -146251,8 +146251,8 @@
    "seasons": [
     {
      "year": 2026,
-     "rank": 449,
-     "rating": 129.6,
+     "rank": 445,
+     "rating": 124.7,
      "team": "ESS"
     }
    ]
@@ -146262,31 +146262,9 @@
    "seasons": [
     {
      "year": 2026,
-     "rank": 462,
-     "rating": 123.8,
+     "rank": 466,
+     "rating": 113.4,
      "team": "NMFC"
-    }
-   ]
-  },
-  "CD_I1034305": {
-   "name": "Jacob Farrow",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 465,
-     "rating": 121.9,
-     "team": "ESS"
-    }
-   ]
-  },
-  "CD_I1027168": {
-   "name": "Dyson Sharp",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 473,
-     "rating": 114.0,
-     "team": "ESS"
     }
    ]
   },
@@ -146345,6 +146323,17 @@
     }
    ]
   },
+  "CD_I1034305": {
+   "name": "Jacob Farrow",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 506,
+     "rating": 91.5,
+     "team": "ESS"
+    }
+   ]
+  },
   "CD_I1033084": {
    "name": "Harry Dean",
    "seasons": [
@@ -146378,13 +146367,13 @@
     }
    ]
   },
-  "CD_I1030308": {
-   "name": "Hussien El Achkar",
+  "CD_I1027168": {
+   "name": "Dyson Sharp",
    "seasons": [
     {
      "year": 2026,
-     "rank": 544,
-     "rating": 69.3,
+     "rank": 541,
+     "rating": 67.1,
      "team": "ESS"
     }
    ]
@@ -146422,17 +146411,6 @@
     }
    ]
   },
-  "CD_I1036584": {
-   "name": "Max Kondogiannis",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 559,
-     "rating": 61.8,
-     "team": "ESS"
-    }
-   ]
-  },
   "CD_I1032398": {
    "name": "Beau Addinsall",
    "seasons": [
@@ -146455,17 +146433,6 @@
     }
    ]
   },
-  "CD_I1012002": {
-   "name": "Jack Watkins",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 593,
-     "rating": 46.5,
-     "team": "PORT"
-    }
-   ]
-  },
   "CD_I1037021": {
    "name": "Sam Swadling",
    "seasons": [
@@ -146477,14 +146444,47 @@
     }
    ]
   },
-  "CD_I1029603": {
-   "name": "Mitch Zadow",
+  "CD_I1030308": {
+   "name": "Hussien El Achkar",
    "seasons": [
     {
      "year": 2026,
-     "rank": 606,
-     "rating": 39.1,
+     "rank": 600,
+     "rating": 37.4,
+     "team": "ESS"
+    }
+   ]
+  },
+  "CD_I1012002": {
+   "name": "Jack Watkins",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 603,
+     "rating": 36.9,
      "team": "PORT"
+    }
+   ]
+  },
+  "CD_I1024047": {
+   "name": "Campbell Lake",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 605,
+     "rating": 36.2,
+     "team": "STK"
+    }
+   ]
+  },
+  "CD_I1036584": {
+   "name": "Max Kondogiannis",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 605,
+     "rating": 35.4,
+     "team": "ESS"
     }
    ]
   },
@@ -146496,17 +146496,6 @@
      "rank": 609,
      "rating": 35.0,
      "team": "GCFC"
-    }
-   ]
-  },
-  "CD_I1033049": {
-   "name": "Xavier Bamert",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 620,
-     "rating": 34.4,
-     "team": "PORT"
     }
    ]
   },
@@ -146532,17 +146521,6 @@
     }
    ]
   },
-  "CD_I1032777": {
-   "name": "Jaxon Artemis",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 629,
-     "rating": 31.0,
-     "team": "ESS"
-    }
-   ]
-  },
   "CD_I1017745": {
    "name": "Liam Puncher",
    "seasons": [
@@ -146551,28 +146529,6 @@
      "rank": 627,
      "rating": 27.2,
      "team": "COLL"
-    }
-   ]
-  },
-  "CD_I1032329": {
-   "name": "Balyn O'Brien",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 641,
-     "rating": 25.5,
-     "team": "PORT"
-    }
-   ]
-  },
-  "CD_I1019944": {
-   "name": "Alex Van Wyk",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": 642,
-     "rating": 25.3,
-     "team": "PORT"
     }
    ]
   },
@@ -146609,6 +146565,17 @@
     }
    ]
   },
+  "CD_I1033042": {
+   "name": "Jack Dalton",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 643,
+     "rating": 20.8,
+     "team": "HAW"
+    }
+   ]
+  },
   "CD_I1027101": {
    "name": "Oliver Francou",
    "seasons": [
@@ -146631,6 +146598,28 @@
     }
    ]
   },
+  "CD_I1036769": {
+   "name": "Charlie Banfield",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 641,
+     "rating": 19.4,
+     "team": "STK"
+    }
+   ]
+  },
+  "CD_I1033071": {
+   "name": "Oliver Greeves",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 654,
+     "rating": 16.8,
+     "team": "HAW"
+    }
+   ]
+  },
   "CD_I1026974": {
    "name": "Noah Roberts-Thomson",
    "seasons": [
@@ -146647,7 +146636,7 @@
    "seasons": [
     {
      "year": 2026,
-     "rank": 665,
+     "rank": 661,
      "rating": 14.7,
      "team": "NMFC"
     }
@@ -146675,6 +146664,28 @@
     }
    ]
   },
+  "CD_I1032408": {
+   "name": "Cameron Nairn",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 674,
+     "rating": 10.6,
+     "team": "HAW"
+    }
+   ]
+  },
+  "CD_I1033049": {
+   "name": "Xavier Bamert",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 671,
+     "rating": 9.7,
+     "team": "PORT"
+    }
+   ]
+  },
   "CD_I1033053": {
    "name": "Archie Ludowyke",
    "seasons": [
@@ -146683,6 +146694,17 @@
      "rank": 694,
      "rating": 6.2,
      "team": "ADEL"
+    }
+   ]
+  },
+  "CD_I1029603": {
+   "name": "Mitch Zadow",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 681,
+     "rating": 5.9,
+     "team": "PORT"
     }
    ]
   },
@@ -146730,6 +146752,17 @@
     }
    ]
   },
+  "CD_I1032777": {
+   "name": "Jaxon Artemis",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 697,
+     "rating": 1.5,
+     "team": "ESS"
+    }
+   ]
+  },
   "CD_I1005152": {
    "name": "Oscar Berry",
    "seasons": [
@@ -146752,14 +146785,14 @@
     }
    ]
   },
-  "CD_I1024047": {
-   "name": "Campbell Lake",
+  "CD_I1019944": {
+   "name": "Alex Van Wyk",
    "seasons": [
     {
      "year": 2026,
      "rank": null,
      "rating": 0.0,
-     "team": "STK"
+     "team": "PORT"
     }
    ]
   },
@@ -146829,17 +146862,6 @@
     }
    ]
   },
-  "CD_I1029046": {
-   "name": "Riley Hamilton",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "GWS"
-    }
-   ]
-  },
   "CD_I1029130": {
    "name": "Max Mapley",
    "seasons": [
@@ -146895,17 +146917,6 @@
     }
    ]
   },
-  "CD_I1031492": {
-   "name": "Aidan Schubert",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "HAW"
-    }
-   ]
-  },
   "CD_I1031718": {
    "name": "Blake Thredgold",
    "seasons": [
@@ -146928,6 +146939,17 @@
     }
    ]
   },
+  "CD_I1032329": {
+   "name": "Balyn O'Brien",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": null,
+     "rating": 0.0,
+     "team": "PORT"
+    }
+   ]
+  },
   "CD_I1032354": {
    "name": "Jevan Phillipou",
    "seasons": [
@@ -146936,17 +146958,6 @@
      "rank": null,
      "rating": 0.0,
      "team": "SYD"
-    }
-   ]
-  },
-  "CD_I1032408": {
-   "name": "Cameron Nairn",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "HAW"
     }
    ]
   },
@@ -146983,17 +146994,6 @@
     }
    ]
   },
-  "CD_I1033042": {
-   "name": "Jack Dalton",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "HAW"
-    }
-   ]
-  },
   "CD_I1033048": {
    "name": "Kye Fincher",
    "seasons": [
@@ -147024,17 +147024,6 @@
      "rank": null,
      "rating": 0.0,
      "team": "GWS"
-    }
-   ]
-  },
-  "CD_I1033071": {
-   "name": "Oliver Greeves",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "HAW"
     }
    ]
   },
@@ -147178,17 +147167,6 @@
      "rank": null,
      "rating": 0.0,
      "team": "NMFC"
-    }
-   ]
-  },
-  "CD_I1036769": {
-   "name": "Charlie Banfield",
-   "seasons": [
-    {
-     "year": 2026,
-     "rank": null,
-     "rating": 0.0,
-     "team": "STK"
     }
    ]
   },
@@ -147376,6 +147354,28 @@
      "rank": null,
      "rating": 0.0,
      "team": "RICH"
+    }
+   ]
+  },
+  "CD_I1029046": {
+   "name": "Riley Hamilton",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 703,
+     "rating": -0.8,
+     "team": "GWS"
+    }
+   ]
+  },
+  "CD_I1031492": {
+   "name": "Aidan Schubert",
+   "seasons": [
+    {
+     "year": 2026,
+     "rank": 707,
+     "rating": -12.0,
+     "team": "HAW"
     }
    ]
   }

@@ -10250,8 +10250,8 @@
     "ESS": {
      "games": 5,
      "disp": 13.0,
-     "af": 59.6,
-     "rating": 9.5,
+     "af": 59.8,
+     "rating": 9.6,
      "goals": 0.0
     }
    },
@@ -10267,7 +10267,7 @@
      "games": 46,
      "disp": 13.7,
      "af": 59.7,
-     "rating": 10.9,
+     "rating": 11.0,
      "goals": 0.0
     }
    },
@@ -10303,7 +10303,7 @@
     "Docklands": {
      "games": 9,
      "disp": 13.2,
-     "af": 59.0,
+     "af": 59.1,
      "rating": 10.0,
      "goals": 0.0
     },
@@ -17214,7 +17214,7 @@
      "games": 6,
      "disp": 7.7,
      "af": 44.7,
-     "rating": 6.8,
+     "rating": 6.6,
      "goals": 0.8
     },
     "WCE": {
@@ -17265,7 +17265,7 @@
      "games": 41,
      "disp": 8.6,
      "af": 44.1,
-     "rating": 6.6,
+     "rating": 6.5,
      "goals": 0.9
     }
    },
@@ -17281,7 +17281,7 @@
      "games": 25,
      "disp": 7.8,
      "af": 42.6,
-     "rating": 6.4,
+     "rating": 6.3,
      "goals": 0.9
     },
     "Perth Stadium": {
@@ -57214,7 +57214,7 @@
      "games": 8,
      "disp": 12.2,
      "af": 72.6,
-     "rating": 13.1,
+     "rating": 13.0,
      "goals": 2.2
     },
     "ADE": {
@@ -57316,7 +57316,7 @@
      "games": 10,
      "disp": 11.0,
      "af": 62.1,
-     "rating": 9.2,
+     "rating": 9.1,
      "goals": 2.0
     }
    }
@@ -90454,7 +90454,7 @@
      "games": 5,
      "disp": 16.6,
      "af": 75.0,
-     "rating": 5.2,
+     "rating": 5.4,
      "goals": 0.2
     },
     "CAR": {
@@ -90556,7 +90556,7 @@
      "games": 9,
      "disp": 18.4,
      "af": 80.4,
-     "rating": 9.4,
+     "rating": 9.5,
      "goals": 0.4
     }
    }
@@ -95634,7 +95634,7 @@
      "games": 5,
      "disp": 20.6,
      "af": 84.6,
-     "rating": 10.0,
+     "rating": 10.1,
      "goals": 0.0
     },
     "GEE": {
@@ -111224,8 +111224,8 @@
     "ESS": {
      "games": 3,
      "disp": 13.7,
-     "af": 52.7,
-     "rating": 5.2,
+     "af": 52.3,
+     "rating": 5.1,
      "goals": 0.0
     },
     "WB": {
@@ -111277,8 +111277,8 @@
     "Docklands": {
      "games": 7,
      "disp": 16.9,
-     "af": 68.0,
-     "rating": 6.6,
+     "af": 67.9,
+     "rating": 6.5,
      "goals": 0.0
     }
    }
