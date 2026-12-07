@@ -12,20 +12,20 @@
  "systems": {
   "rating": {
    "label": "AFL Player Rating",
-   "spearman": 0.61,
+   "spearman": 0.624,
    "top10": 4.3,
-   "top25": 15.7,
-   "aa_hit_rate": 0.439,
-   "aa_hits": 29,
+   "top25": 16.0,
+   "aa_hit_rate": 0.47,
+   "aa_hits": 31,
    "aa_n": 66,
-   "rank": 3,
+   "rank": 2,
    "aa_rank": 2
   },
   "rating_pg": {
    "label": "Rating per game",
-   "spearman": 0.425,
+   "spearman": 0.436,
    "top10": 0.7,
-   "top25": 3.3,
+   "top25": 2.7,
    "aa_hit_rate": 0.091,
    "aa_hits": 6,
    "aa_n": 66,
@@ -40,14 +40,14 @@
    "aa_hit_rate": 0.439,
    "aa_hits": 29,
    "aa_n": 66,
-   "rank": 2,
+   "rank": 3,
    "aa_rank": 3
   },
   "predictor": {
    "label": "ListTrac Brownlow model",
    "spearman": 0.664,
    "top10": 6.7,
-   "top25": 17.7,
+   "top25": 17.3,
    "aa_hit_rate": 0.561,
    "aa_hits": 37,
    "aa_n": 66,
@@ -60,12 +60,23 @@
    "label": "ListTrac Brownlow model",
    "spearman": 0.664,
    "top10": 6.7,
-   "top25": 17.7,
+   "top25": 17.3,
    "aa_hit_rate": 0.561,
    "aa_hits": 37,
    "aa_n": 66,
    "rank": 1,
    "aa_rank": 1
+  },
+  {
+   "label": "AFL Player Rating",
+   "spearman": 0.624,
+   "top10": 4.3,
+   "top25": 16.0,
+   "aa_hit_rate": 0.47,
+   "aa_hits": 31,
+   "aa_n": 66,
+   "rank": 2,
+   "aa_rank": 2
   },
   {
    "label": "AFL Fantasy",
@@ -75,25 +86,14 @@
    "aa_hit_rate": 0.439,
    "aa_hits": 29,
    "aa_n": 66,
-   "rank": 2,
+   "rank": 3,
    "aa_rank": 3
   },
   {
-   "label": "AFL Player Rating",
-   "spearman": 0.61,
-   "top10": 4.3,
-   "top25": 15.7,
-   "aa_hit_rate": 0.439,
-   "aa_hits": 29,
-   "aa_n": 66,
-   "rank": 3,
-   "aa_rank": 2
-  },
-  {
    "label": "Rating per game",
-   "spearman": 0.425,
+   "spearman": 0.436,
    "top10": 0.7,
-   "top25": 3.3,
+   "top25": 2.7,
    "aa_hit_rate": 0.091,
    "aa_hits": 6,
    "aa_n": 66,
@@ -106,7 +106,7 @@
    "label": "ListTrac Brownlow model",
    "spearman": 0.664,
    "top10": 6.7,
-   "top25": 17.7,
+   "top25": 17.3,
    "aa_hit_rate": 0.561,
    "aa_hits": 37,
    "aa_n": 66,
@@ -115,13 +115,13 @@
   },
   {
    "label": "AFL Player Rating",
-   "spearman": 0.61,
+   "spearman": 0.624,
    "top10": 4.3,
-   "top25": 15.7,
-   "aa_hit_rate": 0.439,
-   "aa_hits": 29,
+   "top25": 16.0,
+   "aa_hit_rate": 0.47,
+   "aa_hits": 31,
    "aa_n": 66,
-   "rank": 3,
+   "rank": 2,
    "aa_rank": 2
   },
   {
@@ -132,14 +132,14 @@
    "aa_hit_rate": 0.439,
    "aa_hits": 29,
    "aa_n": 66,
-   "rank": 2,
+   "rank": 3,
    "aa_rank": 3
   },
   {
    "label": "Rating per game",
-   "spearman": 0.425,
+   "spearman": 0.436,
    "top10": 0.7,
-   "top25": 3.3,
+   "top25": 2.7,
    "aa_hit_rate": 0.091,
    "aa_hits": 6,
    "aa_n": 66,
@@ -214,7 +214,7 @@
     "predictor": {
      "spearman": 0.676,
      "top10": 6,
-     "top25": 17,
+     "top25": 16,
      "aa_hits": 13,
      "aa_n": 22
     }
@@ -227,16 +227,16 @@
    "winner": "matt rowell",
    "systems": {
     "rating": {
-     "spearman": 0.648,
+     "spearman": 0.689,
      "top10": 5,
-     "top25": 17,
-     "aa_hits": 7,
+     "top25": 18,
+     "aa_hits": 9,
      "aa_n": 22
     },
     "rating_pg": {
-     "spearman": 0.459,
+     "spearman": 0.49,
      "top10": 1,
-     "top25": 4,
+     "top25": 2,
      "aa_hits": 1,
      "aa_n": 22
     },
