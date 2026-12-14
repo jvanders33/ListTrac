@@ -2,6 +2,20 @@
  "source": "AFL.com.au (AFL content API)",
  "source_url": "https://www.afl.com.au/news",
  "note": "Confirmed contract signings extracted from the AFL news content API; recent window only.",
- "count": 0,
- "events": []
+ "count": 1,
+ "events": [
+  {
+   "name": "Wil Powell",
+   "norm": "wil powell",
+   "date": "2026-12-09",
+   "kind": "extension",
+   "club": "GCS",
+   "length": 2,
+   "end_year": 2029,
+   "end_estimated": false,
+   "current": true,
+   "reporter": "Michael Whiting",
+   "source_url": "https://www.afl.com.au/news/1646957/gold-coast-sun-wil-powell-sets-sights-on-one-club-legacy-with-massive-new-deal"
+  }
+ ]
 }
